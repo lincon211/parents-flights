@@ -33,7 +33,7 @@ OUT_WINDOW = (6 * 60, 12 * 60)        # 去程 06:00–12:00 起飞
 RET_WINDOW = (12 * 60, 19 * 60)       # 回程 12:00–19:00 起飞
 DIRECT_ONLY = True               # 国内段直飞为主，需要转机的放进“被排除”，可手动加回
 MAX_LAYOVER_MIN = 180            # 手动加回的转机航班，转机等待不超过3小时
-RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "6"))  # 深入查回程的合格去程数量
+RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "12"))  # 深入查回程的合格去程数量
 EXCLUDED_PROBES_PER_TRIP = int(os.environ.get("EXCLUDED_PROBES", "2"))  # 再查几个“便宜但被排除”的去程的回程，供网站上手动加回
 TOP_N = 5
 
@@ -154,9 +154,9 @@ def dep_slot(t):
     h = m / 60
     if h < 6:
         return "清晨"
-    if h < 12:
+    if h <= 12:
         return "上午"
-    if h < 19:
+    if h <= 19:
         return "下午"
     if h < 22:
         return "晚上"
@@ -195,7 +195,7 @@ def time_penalty(ob, rleg):
 
 
 def build_pairs(trip, offline=None):
-    """每次刷新约 1日期×1目的地×(1+6+2)=9 次查询。"""
+    """每次刷新约 1日期×1目的地×(1+12+2)=15 次查询（上午起飞的直飞一般约12班，全部查回程）。"""
     outs, pairs, rejected, notes, excluded = [], [], {}, [], []
     for dest in DESTS:
         o, p, r, n, e = build_pairs_dest(trip, dest, offline)
