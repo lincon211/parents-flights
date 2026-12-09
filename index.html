@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>爸妈赴加机票追踪</title>
+<title>爸妈多伦多⇄卡尔加里机票追踪</title>
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1d1f23;--muted:#6b6f76;--line:#e4e2dc;--accent:#b4232c;--good:#1f7a4d;--warn:#a5620a;--chip:#f0eee8}
 @media (prefers-color-scheme:dark){:root{--bg:#16171a;--card:#202226;--ink:#ecebe7;--muted:#9a9ea6;--line:#33363c;--accent:#ef6b6b;--good:#5fc38f;--warn:#e0a54a;--chip:#2a2c31}}
@@ -119,13 +119,13 @@ svg text{fill:var(--muted);font-size:11px}
 </head>
 <body>
 <div class="wrap">
-  <h1>爸妈赴加往返机票追踪</h1>
-  <div class="sub">上海 / 杭州 ⇄ 多伦多 / 温哥华 · 2027年6月19日去 · 6月27日回 · 经济舱 · <span id="upd">加载中…</span></div>
+  <h1>爸妈多伦多⇄卡尔加里机票追踪</h1>
+  <div class="sub">多伦多 ⇄ 卡尔加里 · 2027年6月22日上午去 · 6月26日下午回 · 经济舱 · 直飞优先 · <span id="upd">加载中…</span></div>
 
   <nav class="pnav" id="pnav">
     <a href="#fav" data-p="fav">收藏夹</a>
     <a href="#overall" data-p="overall">综合最佳前十</a>
-    <a href="#time" data-p="time">时间短·上午落地前十</a>
+    <a href="#time" data-p="time">飞行时间最短前十</a>
     <a href="#price" data-p="price">价格最低前十</a>
     <a href="#more" data-p="more">更多</a>
   </nav>
@@ -159,16 +159,16 @@ svg text{fill:var(--muted);font-size:11px}
   <h2>筛选规则与说明</h2>
   <div class="card note">
     <ul>
-      <li>出发：上海浦东、上海虹桥、杭州萧山；到达：多伦多、温哥华。</li>
-      <li>日期：2027年6月19日出发，6月27日返回（原先比较的6月26日出发方案已取消）。</li>
-      <li>只看经济舱；转机等待不超过4小时；只保留中国护照无需过境签的转机地（中国大陆、香港、澳门、日本、韩国、卡塔尔、阿联酋、加拿大境内）。经美国、台湾转机的航班已排除。</li>
-      <li>托运行李：已排除标注“托运行李另收费”的票价。卡片上的托运和随身行李额度是按主承运航司（飞行时间最长那段的航司）经济舱的一般规定整理的，不是从票价里读出来的；基础票、特价票可能更少，购票前请在订票页面核实。</li>
-      <li><b>时间榜</b>：往返总飞行时间（小时）加上落地罚分。加拿大当地上午落地不罚分，中午+1.5，下午+3，晚上+6，深夜+9。</li>
-      <li><b>价格榜</b>：按每人往返价格从低到高。</li>
+      <li>出发：多伦多皮尔逊机场（YYZ）或多伦多市中心岛机场（YTZ）；到达：卡尔加里（YYC）。回程相反。</li>
+      <li>日期和时段：2027年6月22日<b>上午</b>（6:00–12:00）起飞去卡尔加里，6月26日<b>下午</b>（12:00–19:00）起飞回多伦多，均为当地时间。不在这个时段的航班放在“便宜但被排除的选项”里，可以手动加回。</li>
+      <li>只看经济舱，<b>只保留直飞</b>。需要转机的航班也放进被排除的选项里，可手动加回（转机等待不超过3小时）。多伦多飞卡尔加里直飞约4–4.5小时，回程约3.5–4小时（卡尔加里比多伦多晚2小时，看落地钟点时要注意时差）。</li>
+      <li><b>托运行李要特别注意</b>：加拿大国内航线最便宜的经济舱票（加航 Basic/Standard、西捷 UltraBasic/Econo、波特 Basic、Flair 全部票价）<b>都不含免费托运行李</b>，每件每程约 $45–90，需要另付。谷歌航班显示的价格通常就是这种最低票价，卡片上标“不含免费托运”的就是这种情况。想含托运可以买高一档票价（加航 Flex、西捷 EconoFlex 含1件23公斤），或者下单时加购行李，一般提前在网上付比在机场付便宜。</li>
+      <li><b>时间榜</b>：往返总飞行时间（小时）。不在上午/下午时段的（手动加回的）每程加罚2小时。</li>
+      <li><b>价格榜</b>：按每人往返价格从低到高（不含托运行李费）。</li>
       <li><b>否决和加回</b>：任何人都可以把榜单里的机票否决（移到否决区），或把被排除的机票加回榜单。所有人看到的是同一份结果，三个榜单会立即按新名单重新排名，下次自动刷新后也会保持。</li>
       <li><b>综合榜</b>：时间和价格各占50分，满分100。时间比最短的组合多出50%或以上扣满50分，价格比最便宜的贵一倍或以上扣满50分，中间按比例扣。</li>
-      <li><b>退改签</b>：卡片上的退改签说明是按主承运航司经济舱常见票价等级的一般规定整理的，不是那张票的实际规则；最便宜的票通常限制最多，付款前请在订票页面查看“票价规则”。</li>
-      <li>价格来自 Google 航班，为单人往返含税价（加元），两人约为两倍；实际以航司或订票网站为准。2027年6月的部分航班可能尚未开售，开售后会自动出现在“最近变化”里。</li>
+      <li><b>退改签</b>：卡片上的退改签说明是按航司经济舱常见票价等级的一般规定整理的，不是那张票的实际规则；最便宜的票通常不能改也不能退，付款前请在订票页面查看“票价规则”。</li>
+      <li>价格来自 Google 航班，为单人往返含税价（加元），两人约为两倍；实际以航司或订票网站为准。2027年6月的部分航班可能尚未开售，开售后会自动出现在“最近变化”里。之前中国⇄加拿大的搜索结果已经清除。</li>
       <li>同一个去程在每个榜单里最多出现两次，避免榜单被一个航班占满。</li>
     </ul>
     <div id="rej"></div>
@@ -177,62 +177,42 @@ svg text{fill:var(--muted);font-size:11px}
 </div>
 <script>
 const $=s=>document.querySelector(s);
-const TRIPNAME={A:"6/19去·6/27回",B:"6/26去·7/4回（已取消）"};
-const ACTIVE=["A"];   // 只看6/19–6/27
-let D=null,H=[],tab="A",dest="all";
-try{const v=localStorage.getItem("dest");if(["all","YVR","YYZ"].includes(v))dest=v}catch(e){}
-const DESTNAME={all:"多伦多和温哥华",YVR:"只看温哥华",YYZ:"只看多伦多"};
+const TRIPNAME={D:"6/22去·6/26回"};
+const ACTIVE=["D"];   // 只看多伦多⇄卡尔加里 6/22–6/26（之前中国⇄加拿大的记录不再显示）
+let D=null,H=[],tab="D",dest="all";
+try{const v=localStorage.getItem("orig");if(["all","YYZ","YTZ"].includes(v))dest=v}catch(e){}
+const DESTNAME={all:"两个机场都看",YYZ:"只看皮尔逊（YYZ）",YTZ:"只看市中心岛机场（YTZ）"};
 function fmtDur(m){return Math.floor(m/60)+"小时"+(m%60?String(m%60).padStart(2,"0")+"分":"")}
 function fmtT(t){if(!t)return"";const[d,h]=t.split(" ");const[,mo,da]=d.split("-");return `${+mo}月${+da}日 ${h}`}
 function ap(c){return (D.airports&&D.airports[c])||c}
 const BAG={
- "Air Canada":["加拿大航空","2件，每件23公斤（基础票Basic可能只含1件）","1件随身行李＋1件个人物品（不限重）"],
- "Air Canada Rouge":["加拿大航空","2件，每件23公斤（基础票Basic可能只含1件）","1件随身行李＋1件个人物品"],
- "China Eastern":["东方航空","2件，每件23公斤","1件，不超过8公斤"],
- "Shanghai Airlines":["东方航空","2件，每件23公斤","1件，不超过8公斤"],
- "China Southern":["南方航空","2件，每件23公斤","1件，不超过8公斤"],
- "Air China":["中国国际航空","2件，每件23公斤","1件，不超过8公斤"],
- "Hainan Airlines":["海南航空","2件，每件23公斤","1件，不超过8公斤"],
- "Capital Airlines":["首都航空","2件，每件23公斤","1件，不超过8公斤"],
- "Beijing Capital Airlines":["首都航空","2件，每件23公斤","1件，不超过8公斤"],
- "Cathay Pacific":["国泰航空","2件，每件23公斤（轻便经济舱Economy Light可能更少）","1件随身行李＋1件小物品，合计约7公斤"],
- "Hong Kong Airlines":["香港航空","2件，每件23公斤","1件，不超过7公斤"],
- "Korean Air":["大韩航空","2件，每件23公斤","1件随身行李＋1件个人物品，合计不超过10公斤"],
- "Asiana":["韩亚航空","2件，每件23公斤","1件随身行李＋1件个人物品，合计不超过10公斤"],
- "ANA":["全日空","2件，每件23公斤","1件随身行李＋1件个人物品，合计不超过10公斤"],
- "JAL":["日本航空","2件，每件23公斤","1件随身行李＋1件个人物品，合计不超过10公斤"],
- "Japan Airlines":["日本航空","2件，每件23公斤","1件随身行李＋1件个人物品，合计不超过10公斤"],
- "China Airlines":["中华航空","2件，每件23公斤","1件，不超过7公斤"],
- "Qatar Airways":["卡塔尔航空","按票价等级，一般2件，每件23公斤","1件，不超过7公斤"]
+ "Air Canada":["加拿大航空","基础票Basic和标准票Standard<b>不含托运</b>，第1件约$45、第2件约$60（每程）；灵活票Flex含1件23公斤，更高票价含更多","1件随身行李＋1件个人物品（基础票的随身行李规定有调整过，订票时请核实）"],
+ "Air Canada Rouge":["加拿大航空","基础票Basic和标准票Standard<b>不含托运</b>，第1件约$45（每程）；灵活票Flex含1件23公斤","1件随身行李＋1件个人物品"],
+ "Air Canada Express":["加拿大航空","基础票Basic和标准票Standard<b>不含托运</b>，第1件约$45（每程）；灵活票Flex含1件23公斤","1件随身行李＋1件个人物品"],
+ "WestJet":["西捷航空","UltraBasic和Econo<b>不含托运</b>，第1件约$50–93（每程，越早在网上付越便宜）；EconoFlex含1件23公斤","Econo及以上：1件随身行李＋1件个人物品；UltraBasic只能带1件个人物品（不能带登机箱）"],
+ "WestJet Encore":["西捷航空","UltraBasic和Econo<b>不含托运</b>，第1件约$50–93（每程）；EconoFlex含1件23公斤","Econo及以上：1件随身行李＋1件个人物品；UltraBasic只能带个人物品"],
+ "Porter Airlines":["波特航空","Basic、Standard等低价票<b>一般不含托运</b>，需另付费；高档票价或套餐可能含托运，订票时请核实","Standard及以上：1件随身行李＋1件个人物品；Basic只能带1件个人物品"],
+ "Porter":["波特航空","Basic、Standard等低价票<b>一般不含托运</b>，需另付费；高档票价或套餐可能含托运，订票时请核实","Standard及以上：1件随身行李＋1件个人物品；Basic只能带1件个人物品"],
+ "Flair Airlines":["Flair航空（廉价）","<b>所有托运行李都要付费</b>","只含1件小的个人物品，登机箱也要付费"],
+ "Flair":["Flair航空（廉价）","<b>所有托运行李都要付费</b>","只含1件小的个人物品，登机箱也要付费"]
 };
 function bagLine(seg){
   // 行李额度一般按全程飞行时间最长的航段所属航司（主承运人）的规定执行
   const b=BAG[seg.airline];
   if(!b)return `<li><b>${seg.airline_cn}</b>：请在购票页面核实行李额度</li>`;
   return `<li><b>${b[0]}</b>：托运 ${b[1]}；随身 ${b[2]}</li>`}
-// 退改签：按主承运航司经济舱常见票价等级的一般规定整理，仅供参考，以订票时显示的票价规则为准
-const RULE_CN = ["退票：按舱位等级和距离起飞的时间分档收费，离起飞越近费用越高；最低价舱位往往只能退税费","改签：一般可以改日期，按舱位收改期费并补票价差，部分特价舱位不允许改期","一般分为起飞前较早（如7天以上）、临近起飞、起飞后几档，起飞前改退最划算"];
-const RULE={
- "Air Canada":["加拿大航空",["退票：基础票（Basic）和标准票（Standard）一般不退，只能退税费或转成旅行抵用金；灵活票（Flex）可退但收手续费；Latitude 票可全额退",
+// 退改签：按航司经济舱常见票价等级的一般规定整理，仅供参考，以订票时显示的票价规则为准
+const AC_RULE=["加拿大航空",["退票：基础票（Basic）和标准票（Standard）一般不退，只能退税费或转成旅行抵用金；灵活票（Flex）可退但收手续费；Latitude 票可全额退",
    "改签：基础票不能改；标准票可改，收改签费并补差价；灵活票及以上免改签费，只补差价",
-   "订票后24小时内可免费取消（需在起飞前7天以上订票）；其余按票价等级执行，与距起飞时间关系不大"]],
- "China Eastern":["东方航空",RULE_CN],"Shanghai Airlines":["东方航空",RULE_CN],"China Southern":["南方航空",RULE_CN],
- "Air China":["中国国际航空",RULE_CN],"Hainan Airlines":["海南航空",RULE_CN],"Capital Airlines":["首都航空",RULE_CN],"Beijing Capital Airlines":["首都航空",RULE_CN],
- "Korean Air":["大韩航空",["退票：按票价等级和距离起飞的天数分档收费，越早退越便宜；最低价票退票费最高",
-   "改签：可以改，收改签费并补差价，同样越早改越便宜",
-   "按起飞前91天以上、61–90天、15–60天、4–14天、3天内等档次收费"]],
- "Cathay Pacific":["国泰航空",["退票：轻便经济舱（Economy Light）一般不可退；基本经济舱（Essential）收退票费；灵活经济舱（Flex）可退",
-   "改签：轻便经济舱不能改；基本经济舱收改签费并补差价；灵活经济舱免改签费，只补差价",
-   "主要看票价等级，起飞前办理即可；错过航班后再改退通常费用更高或不允许"]],
- "Hong Kong Airlines":["香港航空",["退票：最低价票不可退或只退税费；其他票价收退票费",
-   "改签：收改签费并补差价","起飞前办理，错过航班后通常不能再改退"]],
- "ANA":["全日空",["退票：收退票手续费，最低价票费用较高或不可退","改签：低价票通常不能改，只能退票重买；较高票价可改","起飞前办理"]],
- "JAL":["日本航空",["退票：收退票手续费，最低价票费用较高或不可退","改签：低价票通常不能改，只能退票重买；较高票价可改","起飞前办理"]],
- "Japan Airlines":["日本航空",["退票：收退票手续费，最低价票费用较高或不可退","改签：低价票通常不能改，只能退票重买；较高票价可改","起飞前办理"]],
- "China Airlines":["中华航空",["退票：按票价等级收费，最低价票较高","改签：收改签费并补差价","起飞前办理"]],
- "Qatar Airways":["卡塔尔航空",["退票：经典票（Classic）收较高退票费；便利票（Convenience）和舒适票（Comfort）费用更低",
-   "改签：经典票收改签费；舒适票可免费改，只补差价","起飞前办理，越早越好"]]
-};
+   "订票后24小时内可免费取消（需在起飞前7天以上订票）；其余按票价等级执行"]];
+const WS_RULE=["西捷航空",["退票：UltraBasic 不能退；Econo 取消收手续费，余额存入 WestJet 旅行钱包（Travel Bank）；EconoFlex 取消免手续费",
+   "改签：UltraBasic 不能改；Econo 改签收手续费并补差价；EconoFlex 免改签费，只补差价",
+   "订票后24小时内一般可免费取消；其余按票价等级执行"]];
+const PD_RULE=["波特航空",["退票：Basic 不能退；更高票价可以取消，退成抵用金或按规则退款",
+   "改签：Basic 不能改；Standard 及以上可改，按票价等级收费或免费，并补差价","起飞前办理，越早越好"]];
+const F8_RULE=["Flair航空（廉价）",["退票：一般不退（订票后24小时内可取消）","改签：收改签费并补差价","起飞前办理"]];
+const RULE={"Air Canada":AC_RULE,"Air Canada Rouge":AC_RULE,"Air Canada Express":AC_RULE,"WestJet":WS_RULE,"WestJet Encore":WS_RULE,
+ "Porter Airlines":PD_RULE,"Porter":PD_RULE,"Flair Airlines":F8_RULE,"Flair":F8_RULE};
 function mainCarrier(l){return l.segments.reduce((a,b)=>(b.duration||0)>(a.duration||0)?b:a)}
 function ruleHtml(p){
   const segs=[mainCarrier(p.out),mainCarrier(p.ret)], cn={};segs.forEach(x=>cn[x.airline]=x.airline_cn);
@@ -253,7 +233,7 @@ function legHtml(l,label){
     <div class="lg-m"><small>${fmtDur(l.total_duration)}</small><i class="${stops?"stop":""}"></i><small class="${stops?"":"g"}">${via}</small></div>
     <div class="lg-t r"><b>${l.arr.slice(11,16)}${dd?`<sup>${dd>0?"+":""}${dd}</sup>`:""}</b><small>${ap(l.to)}</small></div>
   </div><div class="lg-f">${fns}<span>${airlines}</span></div>`}
-const AIRSITE={"Air Canada":"https://www.aircanada.com/cn/zh/aco/home.html","China Eastern":"https://www.ceair.com/","China Southern":"https://www.csair.com/","Air China":"https://www.airchina.com.cn/","Hainan Airlines":"https://www.hainanairlines.com/","Cathay Pacific":"https://www.cathaypacific.com/cx/sc_CN.html","Korean Air":"https://www.koreanair.com/?hl=zh","ANA":"https://www.ana.co.jp/zh/cn/","JAL":"https://www.jal.co.jp/cn/zhcn/","Hong Kong Airlines":"https://www.hongkongairlines.com/","Capital Airlines":"https://www.jdair.net/","Beijing Capital Airlines":"https://www.jdair.net/"};
+const AIRSITE={"Air Canada":"https://www.aircanada.com/ca/zh/aco/home.html","Air Canada Rouge":"https://www.aircanada.com/ca/zh/aco/home.html","Air Canada Express":"https://www.aircanada.com/ca/zh/aco/home.html","WestJet":"https://www.westjet.com/","WestJet Encore":"https://www.westjet.com/","Porter Airlines":"https://www.flyporter.com/","Porter":"https://www.flyporter.com/","Flair Airlines":"https://www.flyflair.com/","Flair":"https://www.flyflair.com/"};
 function gfSearch(p){
   const od=p.out_date||(p.out.dep||"").slice(0,10), rd=p.ret_date||(p.ret.dep||"").slice(0,10);
   const q=`Flights from ${p.out.from} to ${p.out.to} on ${od} through ${rd} economy`;
@@ -393,11 +373,11 @@ function byKey(){
   (D.excluded_pairs || []).forEach(p => m[p.key] = p);
   return m;
 }
-const inTab = (t, to) => ACTIVE.includes(t) && (dest === "all" || !to || to === dest);
+const inTab = (t, fr) => ACTIVE.includes(t) && (dest === "all" || !fr || fr === dest);   // 按多伦多出发机场筛选
 // 参与排名的组合：合格的 + 手动加回的，去掉被否决的
 function pool(){
   const L = (D.pairs || []).concat((D.excluded_pairs || []).filter(p => isRestored(p.key)));
-  return L.filter(p => inTab(p.trip, p.out.to) && !isVetoed(p.key));
+  return L.filter(p => inTab(p.trip, p.out.from) && !isVetoed(p.key));
 }
 // 和后台同样的打分方法：时间比最短多50%扣满50分，价格比最便宜贵一倍扣满50分
 function score(L){
@@ -448,9 +428,12 @@ function renderAll(){
 function renderAllViews(){ renderFav(); render(); renderAll(); renderExcluded(); renderVetoed(); navCounts(); }
 function priceTxt(p){ return (p.price_est ? "约$" : "$") + p.price }
 function pairHtml(p,i,extra,withDec){
-  const slotCls=p.arr_slot==="上午"?"g":(p.arr_slot==="晚上"||p.arr_slot==="深夜/凌晨")?"w":"";
+  const os_=p.out_slot||p.arr_slot, rs_=p.ret_slot||"";
+  const sc=(v,want)=>v===want?"g":"w";
   const os = p._os != null ? p._os : p.overall_score;
-  const tags = `<span class="tg ${slotCls}">${p.arr_slot}落地</span>` +
+  const tags = `<span class="tg ${sc(os_,"上午")}">去程${os_}起飞</span>` + (rs_?`<span class="tg ${sc(rs_,"下午")}">回程${rs_}起飞</span>`:"") +
+    (p.out.layovers.length||p.ret.layovers.length?'<span class="tg w">需转机</span>':'<span class="tg g">直飞</span>') +
+    (p.bag_fee?'<span class="tg w" title="这个票价不含免费托运行李，需要另付行李费">不含免费托运</span>':"") +
     (isNew(p.key)?'<span class="tg new">新增</span>':"") +
     (p.reject && isRestored(p.key) ? `<span class="tg warn" title="${p.reject}">手动加回</span>` : "");
   const om=mainCarrier(p.out), rm=mainCarrier(p.ret);
@@ -466,7 +449,8 @@ function pairHtml(p,i,extra,withDec){
   <details class="fc-d"><summary>行李 · 退改签 · 订票链接</summary>
     <div class="dh">🧳 行李额度</div><ul>${bags}</ul>
     <div class="dh">📄 退改签</div><ul>${ruleHtml(p)}</ul>
-    <div class="note">行李和退改签是按主承运航司经济舱的一般规定整理的，不是这张票的实际规则，付款前请在订票页面核实“票价规则”。点航班号可看历史准点。</div>
+    ${p.bag_fee?'<div class="warnt">⚠️ 谷歌航班标明这个价格不含免费托运行李，托运需要另付费（每件每程约$45–90），或者买含行李的高一档票价。</div>':""}
+    <div class="note">行李和退改签是按航司经济舱的一般规定整理的，不是这张票的实际规则，付款前请在订票页面核实“票价规则”。点航班号可看历史准点。</div>
     ${linksHtml(p)}
   </details></div>`}
 const PAGES=["fav","overall","time","price","more"];
@@ -483,11 +467,12 @@ function navCounts(){
 }
 const OPEN=new Set();   // 记住哪些榜单展开了，自动同步时不收起
 function render(){
-  $("#tabs").innerHTML=`<div class="tgrp"><span class="tl">目的地</span>`+Object.entries(DESTNAME).map(([k,v])=>`<button class="${dest===k?"on":""}" data-d="${k}">${v}</button>`).join("")+`</div>`;
+  const origs=new Set((D&&D.pairs||[]).map(p=>p.out.from));
+  $("#tabs").innerHTML=origs.size<2?"":`<div class="tgrp"><span class="tl">多伦多</span>`+Object.entries(DESTNAME).filter(([k])=>k==="all"||origs.has(k)).map(([k,v])=>`<button class="${dest===k?"on":""}" data-d="${k}">${v}</button>`).join("")+`</div>`;
   document.querySelectorAll("#tabs button[data-k]").forEach(b=>b.onclick=()=>{tab=b.dataset.k;renderAllViews()});
-  document.querySelectorAll("#tabs button[data-d]").forEach(b=>b.onclick=()=>{dest=b.dataset.d;try{localStorage.setItem("dest",dest)}catch(e){}renderAllViews()});
+  document.querySelectorAll("#tabs button[data-d]").forEach(b=>b.onclick=()=>{dest=b.dataset.d;try{localStorage.setItem("orig",dest)}catch(e){}renderAllViews()});
   if(!D||!D.pairs||!D.pairs.length){$("#main").innerHTML=["overall","time","price"].map(k=>`<div class="page" data-page="${k}"><div class="card empty">还没有可用的航班数据。首次自动查询完成后这里会显示结果。</div></div>`).join("");return}
-  const sec=[["overall","综合最佳前十","时间和价格各占一半"],["time","飞行时间短、上午落地前十","往返总时长＋落地时段"],["price","价格最低前十","每人往返含税价"]];
+  const sec=[["overall","综合最佳前十","时间和价格各占一半"],["time","飞行时间最短前十","往返总飞行时间，直飞优先"],["price","价格最低前十","每人往返含税价，不含托运行李费"]];
   $("#main").innerHTML=sec.map(([k,t,s])=>{const L=rankFor(k);
     const head=`<div class="page" data-page="${k}"><h2>${t} <small>${s}</small></h2>`;
     if(!L.length) return head+`<div class="card empty">暂无符合条件的组合</div></div>`;
@@ -504,18 +489,18 @@ function renderExcluded(){
   const el=$("#excluded");if(!D){el.innerHTML="";return}
   const rows=[];
   // 1）可以加回的组合（去程和回程都查到了，只是不满足条件）
-  (D.excluded_pairs||[]).filter(p=>inTab(p.trip,p.out.to)&&!isRestored(p.key)&&!isVetoed(p.key)).forEach(p=>{
+  (D.excluded_pairs||[]).filter(p=>inTab(p.trip,p.out.from)&&!isRestored(p.key)&&!isVetoed(p.key)).forEach(p=>{
     rows.push([p.price,`<div><b>${TRIPNAME[p.trip]}</b> · 每人往返 ${priceTxt(p)}${p.price_est?"（回程单独价格未查到，按去程报价估算）":""}<br>
       去程 ${legLine(p.out)}<br>回程 ${legLine(p.ret)}<br>
       <span class="u">排除原因：${p.reject}</span> · <a href="${gfExact(p)||zh(p.gf_url)||gfSearch(p)}" target="_blank" rel="noopener">在谷歌航班核对 ↗</a></div>
       <div class="favbtns"><button class="favbtn" data-dec="restored" data-on="1" data-key="${encodeURIComponent(p.key)}">↩ 撤回否决，加回榜单</button></div>`])});
   // 2）查不到可搭配回程的去程，只能说明原因，没法加回
-  (D.probe_notes||[]).filter(n=>n.returns_seen===0&&inTab(n.trip,n.out_to)).forEach(n=>{
+  (D.probe_notes||[]).filter(n=>n.returns_seen===0&&inTab(n.trip,n.out_from)).forEach(n=>{
     rows.push([n.out_price,`<div><b>${TRIPNAME[n.trip]}</b>：去程 <span class="fn">${n.out}</span>（${ap(n.out_from)}→${ap(n.out_to)}）往返最低 $${n.out_price}，但谷歌航班没有给出可以搭配的回程，所以无法组成往返组合。</div>`])});
   // 3）不合格、这次也没查回程的去程
   const probed=new Set((D.probe_notes||[]).map(n=>n.trip+"|"+n.out));
   const best={};(D.pairs||[]).forEach(p=>{best[p.trip]=Math.min(best[p.trip]||1e9,p.price)});
-  (D.outbounds||[]).filter(o=>!o.valid&&o.price&&o.price<(best[o.trip]||1e9)&&!probed.has(o.trip+"|"+o.key)&&inTab(o.trip,o.to)).forEach(o=>{
+  (D.outbounds||[]).filter(o=>!o.valid&&o.price&&o.price<(best[o.trip]||1e9)&&!probed.has(o.trip+"|"+o.key)&&inTab(o.trip,o.from)).forEach(o=>{
     rows.push([o.price,`<div><b>${TRIPNAME[o.trip]}</b>：去程 <span class="fn">${o.key}</span>（${ap(o.from)}→${ap(o.to)}）往返最低 $${o.price}，排除原因：${o.reject}${layTxt(o.layovers)}。这次没有查它的回程，暂时不能加回。</div>`])});
   rows.sort((a,b)=>a[0]-b[0]);
   el.innerHTML=(decErr?`<div class="note u">${decErr}</div>`:"")+(rows.length?rows.map(r=>`<div class="chg exrow">${r[1]}</div>`).join(""):`<div class="empty">没有被排除的选项</div>`);
@@ -524,7 +509,7 @@ function renderExcluded(){
 function renderVetoed(){
   const el=$("#vetoed");if(!D){el.innerHTML="";return}
   const m=byKey();
-  const recs=Object.values(DEC.vetoed).filter(r=>{const q=m[r.key];return inTab(r.key.split("|")[0],q&&q.out.to)});
+  const recs=Object.values(DEC.vetoed).filter(r=>{const q=m[r.key];return inTab(r.key.split("|")[0],q&&q.out.from)});
   if(!recs.length){el.innerHTML=`<div class="empty">还没有否决的机票。在榜单卡片上点“✕ 否决，移出榜单”即可放到这里。</div>`;return}
   el.innerHTML=recs.map(r=>{const p=m[r.key];
     const body=p?`<b>${TRIPNAME[p.trip]}</b> · 每人往返 ${priceTxt(p)}<br>去程 ${legLine(p.out)}<br>回程 ${legLine(p.ret)}`:
@@ -535,12 +520,12 @@ function renderVetoed(){
 }
 function renderTrend(){
   if(H.length<1){$("#trend").innerHTML=`<div class="empty">暂无历史记录</div>`;return}
-  const W=900,Hh=180,pad=40,pts={A:[],B:[]};
+  const W=900,Hh=180,pad=40,pts={};ACTIVE.forEach(k=>pts[k]=[]);
   H.forEach((h,i)=>{for(const k of ACTIVE){const v=h.best_price&&h.best_price[k];if(v)pts[k].push([i,v])}});
-  const all=[...pts.A,...pts.B].map(p=>p[1]);if(!all.length){$("#trend").innerHTML=`<div class="empty">暂无价格记录</div>`;return}
+  const all=ACTIVE.flatMap(k=>pts[k]).map(p=>p[1]);if(!all.length){$("#trend").innerHTML=`<div class="empty">暂无价格记录</div>`;return}
   const mn=Math.min(...all)*0.97,mx=Math.max(...all)*1.03,n=Math.max(H.length-1,1);
   const X=i=>pad+(W-pad*2)*i/n,Y=v=>Hh-25-(Hh-45)*(v-mn)/((mx-mn)||1);
-  const col={A:"var(--accent)",B:"var(--good)"};
+  const col={D:"var(--accent)"};
   let svg=`<svg viewBox="0 0 ${W} ${Hh}" width="100%" role="img" aria-label="最低价走势">`;
   for(const k of ACTIVE){const p=pts[k];if(!p.length)continue;
     svg+=`<polyline fill="none" stroke="${col[k]}" stroke-width="2" points="${p.map(([i,v])=>X(i)+","+Y(v)).join(" ")}"/>`;

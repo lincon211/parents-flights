@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""抓取并筛选父母赴加往返机票，生成网站数据。
+"""抓取并筛选父母 多伦多⇄卡尔加里 国内往返机票，生成网站数据。
 
 数据来源：SerpApi 的 Google Flights 接口（环境变量 SERPAPI_KEY）。
 输出：data/latest.json（本次结果与排名）、data/history.json（历次快照，用于追踪变化）。
@@ -22,31 +22,20 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 # ---------------- 需求配置 ----------------
-ORIGINS = "PVG,SHA,HGH"          # 上海浦东、上海虹桥、杭州萧山
-DESTS = ["YVR", "YYZ"]           # 温哥华、多伦多分开查，保证两个目的地都有足够的候选
+ORIGINS = "YYZ,YTZ"              # 多伦多皮尔逊、多伦多市中心比利·毕晓普岛机场
+DESTS = ["YYC"]                  # 卡尔加里
 TRIPS = [
-    {"id": "A", "label": "方案一：6月19日出发，6月27日返回", "out": "2027-06-19", "ret": "2027-06-27"},
+    {"id": "D", "label": "6月22日上午去卡尔加里，6月26日下午回多伦多", "out": "2027-06-22", "ret": "2027-06-26"},
 ]
 CURRENCY = "CAD"
-MAX_LAYOVER_MIN = 240            # 转机等待不超过4小时
-RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "4"))  # 每个日期×目的地深入查回程的合格去程数量
-EXCLUDED_PROBES_PER_TRIP = int(os.environ.get("EXCLUDED_PROBES", "1"))  # 再查几个“便宜但被排除”的去程的回程，供网站上手动加回
+# 起飞时段（当地时间，单位：分钟）：去程上午，回程下午
+OUT_WINDOW = (6 * 60, 12 * 60)        # 去程 06:00–12:00 起飞
+RET_WINDOW = (12 * 60, 19 * 60)       # 回程 12:00–19:00 起飞
+DIRECT_ONLY = True               # 国内段直飞为主，需要转机的放进“被排除”，可手动加回
+MAX_LAYOVER_MIN = 180            # 手动加回的转机航班，转机等待不超过3小时
+RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "6"))  # 深入查回程的合格去程数量
+EXCLUDED_PROBES_PER_TRIP = int(os.environ.get("EXCLUDED_PROBES", "2"))  # 再查几个“便宜但被排除”的去程的回程，供网站上手动加回
 TOP_N = 5
-
-# 中国护照无需过境签即可在机场内转机的地区（经美国、台湾转机需签证或许可，排除）
-TRANSIT_OK_PREFIX = {
-    # 中国大陆国内航段（国内转机不涉及过境签）
-    "PEK", "PKX", "SHA", "PVG", "HGH", "CAN", "SZX", "CTU", "TFU", "CKG", "XMN", "TAO",
-    "NKG", "WUH", "XIY", "KMG", "SHE", "DLC", "TSN", "CSX", "FOC", "HRB", "CGO", "TNA", "NGB", "WNZ",
-    # 香港、澳门
-    "HKG", "MFM",
-    # 韩国、日本（机场内转机免签）
-    "ICN", "GMP", "PUS", "NRT", "HND", "KIX", "NGO", "FUK", "CTS",
-    # 卡塔尔、阿联酋（中国护照免签，机场内转机无需签证）
-    "DOH", "DXB", "AUH",
-    # 加拿大境内（持加拿大签证入境后转国内航班）
-    "YVR", "YYZ", "YYC", "YUL", "YEG", "YOW", "YWG",
-}
 
 AIRLINE_CN = {
     "Air Canada": "加拿大航空", "China Eastern": "东方航空", "China Southern": "南方航空",
@@ -58,10 +47,14 @@ AIRLINE_CN = {
     "Air Canada Rouge": "加航胭脂", "Zipair": "ZIPAIR", "Hong Kong Airlines": "香港航空",
     "Air Premia": "Air Premia（韩国）", "EVA Air": "长荣航空", "Shenzhen Airlines": "深圳航空",
     "Tibet Airlines": "西藏航空", "Spring Airlines": "春秋航空",
+    "Porter Airlines": "波特航空", "Porter": "波特航空", "Flair Airlines": "Flair航空（廉价）",
+    "Flair": "Flair航空（廉价）", "Air Transat": "越洋航空", "Air Canada Express": "加拿大航空（支线）",
+    "Air Canada Express - Jazz": "加拿大航空（支线）", "WestJet Encore": "西捷航空（支线）",
 }
 
 AIRPORT_CN = {
-    "PVG": "上海浦东", "SHA": "上海虹桥", "HGH": "杭州萧山", "YYZ": "多伦多皮尔逊", "YVR": "温哥华",
+    "YYZ": "多伦多皮尔逊", "YTZ": "多伦多市中心岛机场", "YYC": "卡尔加里", "YVR": "温哥华",
+    "PVG": "上海浦东", "SHA": "上海虹桥", "HGH": "杭州萧山",
     "PEK": "北京首都", "PKX": "北京大兴", "CAN": "广州白云", "SZX": "深圳宝安", "CTU": "成都双流",
     "TFU": "成都天府", "CKG": "重庆江北", "XMN": "厦门高崎", "TAO": "青岛胶东", "NKG": "南京禄口",
     "HKG": "香港", "MFM": "澳门", "ICN": "首尔仁川", "GMP": "首尔金浦", "NRT": "东京成田",
@@ -140,6 +133,7 @@ def parse_leg(opt):
         "token": opt.get("departure_token"),
         "extensions": [e.lower() for e in (opt.get("extensions") or [])],
     }
+    leg["bag_fee"] = any(m in e for e in leg["extensions"] for m in BAG_FEE_MARKERS)
     leg["key"] = "+".join(s["flight"].replace(" ", "") for s in leg["segments"])
     leg["from"] = leg["segments"][0]["from"]
     leg["to"] = leg["segments"][-1]["to"]
@@ -148,45 +142,60 @@ def parse_leg(opt):
     return leg
 
 
-def reject_reason(leg):
-    """返回不符合要求的原因（中文），符合则返回 None。"""
+def minutes(t):
+    return int(t[11:13]) * 60 + int(t[14:16]) if t else None
+
+
+def dep_slot(t):
+    """起飞时段的中文名。"""
+    m = minutes(t)
+    if m is None:
+        return "未知"
+    h = m / 60
+    if h < 6:
+        return "清晨"
+    if h < 12:
+        return "上午"
+    if h < 19:
+        return "下午"
+    if h < 22:
+        return "晚上"
+    return "深夜"
+
+
+def reject_reason(leg, kind="out"):
+    """返回不符合要求的原因（中文），符合则返回 None。kind=out 去程 / ret 回程。"""
     for s in leg["segments"]:
         cls = (s["class"] or "").lower()
         if cls and "economy" not in cls:
             return "非经济舱"
         if "premium" in cls:
             return "非普通经济舱"
+    if DIRECT_ONLY and leg["layovers"]:
+        return "需要转机（有直飞可选）"
     for l in leg["layovers"]:
-        if l["airport"] not in TRANSIT_OK_PREFIX:
-            return f"经{AIRPORT_CN.get(l['airport'], l['airport'])}转机需签证或未确认免签"
         if (l["duration"] or 0) > MAX_LAYOVER_MIN:
-            return "转机等待超过4小时"
-    for s in leg["segments"][1:]:
-        if s["from"] not in TRANSIT_OK_PREFIX:
-            return "经停地需签证"
-    if any(m in e for e in leg["extensions"] for m in BAG_FEE_MARKERS):
-        return "不含免费托运行李"
+            return "转机等待超过3小时"
+    lo, hi = OUT_WINDOW if kind == "out" else RET_WINDOW
+    m = minutes(leg["dep"])
+    if m is not None and not (lo <= m <= hi):
+        want = "上午" if kind == "out" else "下午"
+        return f"不是{want}起飞（{leg['dep'][11:16]}起飞）"
     return None
 
 
-def arrival_penalty(arr_time):
-    """按加拿大当地落地时间给罚分（单位：小时，越小越好）。早上最好，晚上和深夜最差。"""
-    if not arr_time:
-        return 6, "未知"
-    h = int(arr_time[11:13]) + int(arr_time[14:16]) / 60
-    if 6 <= h < 12:
-        return 0, "上午"
-    if 12 <= h < 15:
-        return 1.5, "中午"
-    if 15 <= h < 18:
-        return 3, "下午"
-    if 18 <= h < 22:
-        return 6, "晚上"
-    return 9, "深夜/凌晨"
+def time_penalty(ob, rleg):
+    """时段罚分（小时）：去程上午、回程下午起飞不罚分；不在时段内的（手动加回的）各罚2小时。"""
+    pen = 0
+    for leg, (lo, hi) in ((ob, OUT_WINDOW), (rleg, RET_WINDOW)):
+        m = minutes(leg["dep"])
+        if m is not None and not (lo <= m <= hi):
+            pen += 2
+    return pen
 
 
 def build_pairs(trip, offline=None):
-    """两个目的地分别查询后合并。每次刷新约 1日期×2目的地×(1+4+1)=12 次查询。"""
+    """每次刷新约 1日期×1目的地×(1+6+2)=9 次查询。"""
     outs, pairs, rejected, notes, excluded = [], [], {}, [], []
     for dest in DESTS:
         o, p, r, n, e = build_pairs_dest(trip, dest, offline)
@@ -207,7 +216,7 @@ def build_pairs_dest(trip, dest, offline=None):
         leg = parse_leg(o)
         if not leg:
             continue
-        why = reject_reason(leg)
+        why = reject_reason(leg, "out")
         leg["valid"] = why is None
         leg["reject"] = why
         outs.append(leg)
@@ -217,7 +226,7 @@ def build_pairs_dest(trip, dest, offline=None):
 
     # 选出最值得深入查回程的去程：价格最低 + 时间/落地最好的，各取一半
     def tscore(l):
-        return l["total_duration"] / 60 + arrival_penalty(l["arr"])[0]
+        return l["total_duration"] / 60
     by_price = sorted(valid_outs, key=lambda l: l["price"] or 1e9)
     by_time = sorted(valid_outs, key=tscore)
     probes = []
@@ -244,14 +253,16 @@ def build_pairs_dest(trip, dest, offline=None):
             rleg = parse_leg(r)
             if not rleg:
                 continue
-            why = reject_reason(rleg)
-            pen, slot = arrival_penalty(ob["arr"])
+            why = reject_reason(rleg, "ret")
+            pen = time_penalty(ob, rleg)
             pair = {
                 "trip": trip["id"], "key": f"{trip['id']}|{ob['key']}|{rleg['key']}",
                 "out": strip(ob), "ret": strip(rleg),
                 "price": rleg["price"] or ob["price"], "price_est": not rleg["price"],
                 "total_minutes": ob["total_duration"] + rleg["total_duration"],
-                "arr_penalty": pen, "arr_slot": slot, "gf_url": gf_url,
+                "arr_penalty": pen, "arr_slot": dep_slot(ob["dep"]),
+                "out_slot": dep_slot(ob["dep"]), "ret_slot": dep_slot(rleg["dep"]),
+                "bag_fee": bool(ob.get("bag_fee") or rleg.get("bag_fee")), "gf_url": gf_url,
                 "out_date": trip["out"], "ret_date": trip["ret"],
             }
             reasons = []
