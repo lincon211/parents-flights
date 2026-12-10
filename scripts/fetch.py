@@ -30,12 +30,18 @@ TRIPS = [
 CURRENCY = "CAD"
 # 起飞时段（当地时间，单位：分钟）：去程上午，回程下午
 OUT_WINDOW = (6 * 60, 12 * 60)        # 去程 06:00–12:00 起飞
-RET_WINDOW = (12 * 60, 19 * 60)       # 回程 12:00–19:00 起飞
+RET_WINDOW = (12 * 60, 22 * 60)       # 回程 12:00–22:00 起飞（下午或晚上；更晚的是红眼航班）
 DIRECT_ONLY = True               # 国内段直飞为主，需要转机的放进“被排除”，可手动加回
 MAX_LAYOVER_MIN = 180            # 手动加回的转机航班，转机等待不超过3小时
-RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "12"))  # 深入查回程的合格去程数量
+RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "10"))  # 深入查回程的合格去程数量
 EXCLUDED_PROBES_PER_TRIP = int(os.environ.get("EXCLUDED_PROBES", "2"))  # 再查几个“便宜但被排除”的去程的回程，供网站上手动加回
 TOP_N = 5
+# 每人至少要1件托运＋1件随身：查询时带 bags=1，让谷歌给出含随身行李的价格；
+# 票价不含免费托运的（谷歌标注 Checked baggage for a fee），按航司网上预付第1件托运的价格（每程）加进总价。
+CHECKED_FEE = {"Air Canada": 45, "Air Canada Rouge": 45, "Air Canada Express": 45,
+               "WestJet": 50, "WestJet Encore": 50, "Porter Airlines": 50, "Porter": 50,
+               "Flair Airlines": 55, "Flair": 55}
+DEFAULT_CHECKED_FEE = 60
 
 AIRLINE_CN = {
     "Air Canada": "加拿大航空", "China Eastern": "东方航空", "China Southern": "南方航空",
@@ -75,7 +81,7 @@ def serpapi(params, offline_dir=None, tag=None):
     if not key:
         sys.exit("缺少 SERPAPI_KEY 环境变量")
     base = {"engine": "google_flights", "currency": CURRENCY, "hl": "en", "gl": "ca",
-            "travel_class": 1, "adults": 1, "api_key": key}
+            "travel_class": 1, "adults": 1, "bags": 1, "api_key": key}
     base.update(params)
     url = "https://serpapi.com/search.json?" + urllib.parse.urlencode(base)
     try:
@@ -156,7 +162,7 @@ def dep_slot(t):
         return "清晨"
     if h <= 12:
         return "上午"
-    if h <= 19:
+    if h < 19:
         return "下午"
     if h < 22:
         return "晚上"
@@ -179,9 +185,20 @@ def reject_reason(leg, kind="out"):
     lo, hi = OUT_WINDOW if kind == "out" else RET_WINDOW
     m = minutes(leg["dep"])
     if m is not None and not (lo <= m <= hi):
-        want = "上午" if kind == "out" else "下午"
+        want = "上午" if kind == "out" else "下午或晚上"
         return f"不是{want}起飞（{leg['dep'][11:16]}起飞）"
     return None
+
+
+def main_airline(leg):
+    return max(leg["segments"], key=lambda s: s.get("duration") or 0)["airline"]
+
+
+def bag_add(leg):
+    """这一程为了带1件托运要另付的钱（票价已含免费托运的为0）。"""
+    if not leg.get("bag_fee"):
+        return 0
+    return CHECKED_FEE.get(main_airline(leg), DEFAULT_CHECKED_FEE)
 
 
 def time_penalty(ob, rleg):
@@ -195,7 +212,7 @@ def time_penalty(ob, rleg):
 
 
 def build_pairs(trip, offline=None):
-    """每次刷新约 1日期×1目的地×(1+12+2)=15 次查询（上午起飞的直飞一般约12班，全部查回程）。"""
+    """每次刷新约 1+10+2=13 次查询。"""
     outs, pairs, rejected, notes, excluded = [], [], {}, [], []
     for dest in DESTS:
         o, p, r, n, e = build_pairs_dest(trip, dest, offline)
@@ -258,13 +275,15 @@ def build_pairs_dest(trip, dest, offline=None):
             pair = {
                 "trip": trip["id"], "key": f"{trip['id']}|{ob['key']}|{rleg['key']}",
                 "out": strip(ob), "ret": strip(rleg),
-                "price": rleg["price"] or ob["price"], "price_est": not rleg["price"],
+                "ticket_price": rleg["price"] or ob["price"], "price_est": not rleg["price"],
+                "bag_out": bag_add(ob), "bag_ret": bag_add(rleg),
                 "total_minutes": ob["total_duration"] + rleg["total_duration"],
                 "arr_penalty": pen, "arr_slot": dep_slot(ob["dep"]),
                 "out_slot": dep_slot(ob["dep"]), "ret_slot": dep_slot(rleg["dep"]),
                 "bag_fee": bool(ob.get("bag_fee") or rleg.get("bag_fee")), "gf_url": gf_url,
                 "out_date": trip["out"], "ret_date": trip["ret"],
             }
+            pair["price"] = pair["ticket_price"] + pair["bag_out"] + pair["bag_ret"]
             reasons = []
             if ob["reject"]:
                 reasons.append("去程" + ob["reject"])

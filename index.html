@@ -120,7 +120,7 @@ svg text{fill:var(--muted);font-size:11px}
 <body>
 <div class="wrap">
   <h1>爸妈多伦多⇄卡尔加里机票追踪</h1>
-  <div class="sub">多伦多 ⇄ 卡尔加里 · 2027年6月22日上午去 · 6月26日下午回 · 经济舱 · 直飞优先 · <span id="upd">加载中…</span></div>
+  <div class="sub">多伦多 ⇄ 卡尔加里 · 2027年6月22日上午去 · 6月26日下午或晚上回 · 经济舱 · 每人含1件托运＋1件随身 · 直飞优先 · <span id="upd">加载中…</span></div>
 
   <nav class="pnav" id="pnav">
     <a href="#fav" data-p="fav">收藏夹</a>
@@ -160,11 +160,11 @@ svg text{fill:var(--muted);font-size:11px}
   <div class="card note">
     <ul>
       <li>出发：多伦多皮尔逊机场（YYZ）或多伦多市中心岛机场（YTZ）；到达：卡尔加里（YYC）。回程相反。</li>
-      <li>日期和时段：2027年6月22日<b>上午</b>（6:00–12:00）起飞去卡尔加里，6月26日<b>下午</b>（12:00–19:00）起飞回多伦多，均为当地时间。不在这个时段的航班放在“便宜但被排除的选项”里，可以手动加回。</li>
+      <li>日期和时段：2027年6月22日<b>上午</b>（6:00–12:00）起飞去卡尔加里，6月26日<b>下午或晚上</b>（12:00–22:00）起飞回多伦多，均为当地时间。更晚的是半夜才到的红眼航班，和其他不在时段内的航班一起放在“便宜但被排除的选项”里，可以手动加回。</li>
       <li>只看经济舱，<b>只保留直飞</b>。需要转机的航班也放进被排除的选项里，可手动加回（转机等待不超过3小时）。多伦多飞卡尔加里直飞约4–4.5小时，回程约3.5–4小时（卡尔加里比多伦多晚2小时，看落地钟点时要注意时差）。</li>
-      <li><b>托运行李要特别注意</b>：加拿大国内航线最便宜的经济舱票（加航 Basic/Standard、西捷 UltraBasic/Econo、波特 Basic、Flair 全部票价）<b>都不含免费托运行李</b>，每件每程约 $45–90，需要另付。谷歌航班显示的价格通常就是这种最低票价，卡片上标“不含免费托运”的就是这种情况。想含托运可以买高一档票价（加航 Flex、西捷 EconoFlex 含1件23公斤），或者下单时加购行李，一般提前在网上付比在机场付便宜。</li>
-      <li><b>时间榜</b>：往返总飞行时间（小时）。不在上午/下午时段的（手动加回的）每程加罚2小时。</li>
-      <li><b>价格榜</b>：按每人往返价格从低到高（不含托运行李费）。</li>
+      <li><b>行李：每人都按至少1件托运＋1件随身行李计算</b>。加拿大国内最便宜的经济舱票一般不含免费托运（有的连登机箱都不含）。网站查询时已让谷歌航班按“带1件随身行李”报价（会自动避开不能带登机箱的最低票价，或把登机箱费算进去）；谷歌标明不含免费托运的，再按航司网上预付第1件托运的价格加进总价（每程：加航约$45、西捷约$50、波特约$50、Flair约$55）。所以卡片上的价格是<b>含行李的估算总价</b>，下面会写明“票价＋托运费”。订票时记得在网上<b>预先加购托运行李</b>（比在机场付便宜），或者直接买含行李的高一档票价（加航 Flex、西捷 EconoFlex、波特 Flexible 都含1件托运，如果价差小于行李费更划算）。</li>
+      <li><b>时间榜</b>：往返总飞行时间（小时）。不在规定时段的（手动加回的）每程加罚2小时。</li>
+      <li><b>价格榜</b>：按每人往返含行李的估算总价从低到高。</li>
       <li><b>否决和加回</b>：任何人都可以把榜单里的机票否决（移到否决区），或把被排除的机票加回榜单。所有人看到的是同一份结果，三个榜单会立即按新名单重新排名，下次自动刷新后也会保持。</li>
       <li><b>综合榜</b>：时间和价格各占50分，满分100。时间比最短的组合多出50%或以上扣满50分，价格比最便宜的贵一倍或以上扣满50分，中间按比例扣。</li>
       <li><b>退改签</b>：卡片上的退改签说明是按航司经济舱常见票价等级的一般规定整理的，不是那张票的实际规则；最便宜的票通常不能改也不能退，付款前请在订票页面查看“票价规则”。</li>
@@ -426,30 +426,38 @@ function renderAll(){
   bindFavBtns($("#all")); bindDecBtns($("#all"));
 }
 function renderAllViews(){ renderFav(); render(); renderAll(); renderExcluded(); renderVetoed(); navCounts(); }
-function priceTxt(p){ return (p.price_est ? "约$" : "$") + p.price }
+function priceTxt(p){ return (p.price_est || bagAdd(p) ? "约$" : "$") + p.price }
+function bagAdd(p){ return (p.bag_out||0) + (p.bag_ret||0) }
+// 价格拆分：票价（已含1件随身）＋ 托运行李费
+function priceSplit(p){
+  if(p.ticket_price==null) return "";
+  const a=bagAdd(p); if(!a) return `票价已含1件托运和1件随身行李`;
+  const parts=[]; if(p.bag_out) parts.push(`去程约$${p.bag_out}`); if(p.bag_ret) parts.push(`回程约$${p.bag_ret}`);
+  return `票价 $${p.ticket_price}（已含1件随身）＋ 托运1件 ${parts.join("、")} ＝ 约$${p.price}`}
 function pairHtml(p,i,extra,withDec){
   const os_=p.out_slot||p.arr_slot, rs_=p.ret_slot||"";
   const sc=(v,want)=>v===want?"g":"w";
   const os = p._os != null ? p._os : p.overall_score;
-  const tags = `<span class="tg ${sc(os_,"上午")}">去程${os_}起飞</span>` + (rs_?`<span class="tg ${sc(rs_,"下午")}">回程${rs_}起飞</span>`:"") +
+  const tags = `<span class="tg ${sc(os_,"上午")}">去程${os_}起飞</span>` + (rs_?`<span class="tg ${rs_==="下午"||rs_==="晚上"?"g":"w"}">回程${rs_}起飞</span>`:"") +
     (p.out.layovers.length||p.ret.layovers.length?'<span class="tg w">需转机</span>':'<span class="tg g">直飞</span>') +
-    (p.bag_fee?'<span class="tg w" title="这个票价不含免费托运行李，需要另付行李费">不含免费托运</span>':"") +
+    (bagAdd(p)?`<span class="tg w" title="票价不含免费托运，已把预付1件托运的费用算进总价">托运费已加入</span>`:'<span class="tg g">含1托运＋1随身</span>') +
     (isNew(p.key)?'<span class="tg new">新增</span>':"") +
     (p.reject && isRestored(p.key) ? `<span class="tg warn" title="${p.reject}">手动加回</span>` : "");
   const om=mainCarrier(p.out), rm=mainCarrier(p.ret);
   const bags=[...new Map([om,rm].map(x=>[x.airline,x])).values()].map(bagLine).join("");
   return `<div class="card fc">
   <div class="fc-h"><span class="rk">${i+1}</span><div class="fc-tags">${tags}</div>
-    <div class="fc-p">${priceTxt(p)}<small>每人 · 两人 $${p.price*2}</small></div></div>
+    <div class="fc-p">${priceTxt(p)}<small>每人含行李 · 两人 $${p.price*2}</small></div></div>
   ${legHtml(p.out,"去程")}${legHtml(p.ret,"回程")}
   ${p.reject && isRestored(p.key)?`<div class="note warnt">手动加回，原排除原因：${p.reject}</div>`:""}
   ${extra||""}
-  <div class="fc-b"><span class="meta">往返共飞 ${fmtDur(p.total_minutes)}${os!=null?` · 综合分 ${os}`:""}</span>
+  <div class="fc-b"><span class="meta">${bagAdd(p)?`票价$${p.ticket_price}＋托运约$${bagAdd(p)} · `:""}往返共飞 ${fmtDur(p.total_minutes)}${os!=null?` · 综合分 ${os}`:""}</span>
     <span class="acts">${favBtns(p)}${withDec===false?"":decBtns(p)}</span></div>
   <details class="fc-d"><summary>行李 · 退改签 · 订票链接</summary>
     <div class="dh">🧳 行李额度</div><ul>${bags}</ul>
     <div class="dh">📄 退改签</div><ul>${ruleHtml(p)}</ul>
-    ${p.bag_fee?'<div class="warnt">⚠️ 谷歌航班标明这个价格不含免费托运行李，托运需要另付费（每件每程约$45–90），或者买含行李的高一档票价。</div>':""}
+    <div class="dh">💰 价格构成（每人）</div><div>${priceSplit(p)}</div>
+    ${bagAdd(p)?'<div class="warnt">⚠️ 这个票价不含免费托运行李。订票时请在网上预先加购1件托运（每人每程），或者改买含托运的高一档票价；在机场再付会更贵。</div>':""}
     <div class="note">行李和退改签是按航司经济舱的一般规定整理的，不是这张票的实际规则，付款前请在订票页面核实“票价规则”。点航班号可看历史准点。</div>
     ${linksHtml(p)}
   </details></div>`}
@@ -472,7 +480,7 @@ function render(){
   document.querySelectorAll("#tabs button[data-k]").forEach(b=>b.onclick=()=>{tab=b.dataset.k;renderAllViews()});
   document.querySelectorAll("#tabs button[data-d]").forEach(b=>b.onclick=()=>{dest=b.dataset.d;try{localStorage.setItem("orig",dest)}catch(e){}renderAllViews()});
   if(!D||!D.pairs||!D.pairs.length){$("#main").innerHTML=["overall","time","price"].map(k=>`<div class="page" data-page="${k}"><div class="card empty">还没有可用的航班数据。首次自动查询完成后这里会显示结果。</div></div>`).join("");return}
-  const sec=[["overall","综合最佳前十","时间和价格各占一半"],["time","飞行时间最短前十","往返总飞行时间，直飞优先"],["price","价格最低前十","每人往返含税价，不含托运行李费"]];
+  const sec=[["overall","综合最佳前十","时间和价格各占一半"],["time","飞行时间最短前十","往返总飞行时间，直飞优先"],["price","价格最低前十","每人往返含税价，已含1件托运＋1件随身"]];
   $("#main").innerHTML=sec.map(([k,t,s])=>{const L=rankFor(k);
     const head=`<div class="page" data-page="${k}"><h2>${t} <small>${s}</small></h2>`;
     if(!L.length) return head+`<div class="card empty">暂无符合条件的组合</div></div>`;
