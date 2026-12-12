@@ -30,7 +30,7 @@ TRIPS = [
 CURRENCY = "CAD"
 # 起飞时段（当地时间，单位：分钟）：去程上午，回程下午
 OUT_WINDOW = (6 * 60, 12 * 60)        # 去程 06:00–12:00 起飞
-RET_WINDOW = (12 * 60, 22 * 60)       # 回程 12:00–22:00 起飞（下午或晚上；更晚的是红眼航班）
+RET_WINDOW = (12 * 60, 23 * 60 + 59)  # 回程 12:00–23:59 起飞（下午或晚上，午夜前）
 DIRECT_ONLY = True               # 国内段直飞为主，需要转机的放进“被排除”，可手动加回
 MAX_LAYOVER_MIN = 180            # 手动加回的转机航班，转机等待不超过3小时
 RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "10"))  # 深入查回程的合格去程数量
@@ -164,7 +164,7 @@ def dep_slot(t):
         return "上午"
     if h < 19:
         return "下午"
-    if h < 22:
+    if h < 24:
         return "晚上"
     return "深夜"
 
