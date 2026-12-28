@@ -1,0 +1,5603 @@
+{
+ "updated": "2026-12-28T00:09:06+00:00",
+ "currency": "CAD",
+ "trips": [
+  {
+   "id": "E",
+   "label": "6月21日上午去卡尔加里，6月25日晚上回多伦多",
+   "out": "2027-06-21",
+   "ret": "2027-06-25",
+   "rank": {
+    "time": [
+     "E|AC137|F8624",
+     "E|AC141|F8624",
+     "E|AC135|F8624",
+     "E|WS627|F8624",
+     "E|WS631|F8624"
+    ],
+    "price": [
+     "E|WS627|F8624",
+     "E|WS631|F8624",
+     "E|WS633|F8624",
+     "E|WS635|F8624",
+     "E|WS637|F8624"
+    ],
+    "overall": [
+     "E|WS627|F8624",
+     "E|WS631|F8624",
+     "E|WS633|F8624",
+     "E|WS635|F8624",
+     "E|WS637|F8624"
+    ]
+   },
+   "outbound_count": 29,
+   "valid_outbound_count": 12,
+   "pair_count": 27
+  }
+ ],
+ "outbounds": [
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS627",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 06:15",
+   "arr": "2027-06-21 08:35",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 627",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 06:15",
+     "arr": "2027-06-21 08:35",
+     "duration": 260,
+     "aircraft": "Boeing 737",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS631",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 07:00",
+   "arr": "2027-06-21 09:20",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 631",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 07:00",
+     "arr": "2027-06-21 09:20",
+     "duration": 260,
+     "aircraft": "Boeing 737",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS633",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 09:00",
+   "arr": "2027-06-21 11:20",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 633",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 09:00",
+     "arr": "2027-06-21 11:20",
+     "duration": 260,
+     "aircraft": "Boeing 737",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS635",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 10:00",
+   "arr": "2027-06-21 12:20",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 635",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 10:00",
+     "arr": "2027-06-21 12:20",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS637",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 10:50",
+   "arr": "2027-06-21 13:10",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 637",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 10:50",
+     "arr": "2027-06-21 13:10",
+     "duration": 260,
+     "aircraft": "Boeing 737",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS639",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 12:00",
+   "arr": "2027-06-21 14:20",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 639",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 12:00",
+     "arr": "2027-06-21 14:20",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS641",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 13:30",
+   "arr": "2027-06-21 15:50",
+   "valid": false,
+   "reject": "不是上午起飞（13:30起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 641",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 13:30",
+     "arr": "2027-06-21 15:50",
+     "duration": 260,
+     "aircraft": "Boeing 737",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS645",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 15:50",
+   "arr": "2027-06-21 18:10",
+   "valid": false,
+   "reject": "不是上午起飞（15:50起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 645",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 15:50",
+     "arr": "2027-06-21 18:10",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS651",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 18:30",
+   "arr": "2027-06-21 20:50",
+   "valid": false,
+   "reject": "不是上午起飞（18:30起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 651",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 18:30",
+     "arr": "2027-06-21 20:50",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS655",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 20:00",
+   "arr": "2027-06-21 22:20",
+   "valid": false,
+   "reject": "不是上午起飞（20:00起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 655",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 20:00",
+     "arr": "2027-06-21 22:20",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 259,
+   "price": 426,
+   "bag_fee": true,
+   "key": "WS659",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 22:25",
+   "arr": "2027-06-22 00:44",
+   "valid": false,
+   "reject": "不是上午起飞（22:25起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 659",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 22:25",
+     "arr": "2027-06-22 00:44",
+     "duration": 259,
+     "aircraft": "Boeing 737",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 483,
+   "bag_fee": true,
+   "key": "F8623",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 10:00",
+   "arr": "2027-06-21 12:20",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "F8 623",
+     "airline": "Flair Airlines",
+     "airline_cn": "Flair航空（廉价）",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 10:00",
+     "arr": "2027-06-21 12:20",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 483,
+   "bag_fee": true,
+   "key": "F8627",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 13:55",
+   "arr": "2027-06-21 16:15",
+   "valid": false,
+   "reject": "不是上午起飞（13:55起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "F8 627",
+     "airline": "Flair Airlines",
+     "airline_cn": "Flair航空（廉价）",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 13:55",
+     "arr": "2027-06-21 16:15",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 260,
+   "price": 483,
+   "bag_fee": true,
+   "key": "F8625",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 15:15",
+   "arr": "2027-06-21 17:35",
+   "valid": false,
+   "reject": "不是上午起飞（15:15起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "F8 625",
+     "airline": "Flair Airlines",
+     "airline_cn": "Flair航空（廉价）",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 15:15",
+     "arr": "2027-06-21 17:35",
+     "duration": 260,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 255,
+   "price": 502,
+   "bag_fee": true,
+   "key": "F8629",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 21:30",
+   "arr": "2027-06-21 23:45",
+   "valid": false,
+   "reject": "不是上午起飞（21:30起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "F8 629",
+     "airline": "Flair Airlines",
+     "airline_cn": "Flair航空（廉价）",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 21:30",
+     "arr": "2027-06-21 23:45",
+     "duration": 255,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 554,
+   "bag_fee": true,
+   "key": "AC137",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 10:00",
+   "arr": "2027-06-21 12:16",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 137",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 10:00",
+     "arr": "2027-06-21 12:16",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 554,
+   "bag_fee": true,
+   "key": "AC141",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 12:00",
+   "arr": "2027-06-21 14:16",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 141",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 12:00",
+     "arr": "2027-06-21 14:16",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "airport": "YWG",
+     "duration": 30,
+     "overnight": false
+    }
+   ],
+   "total_duration": 330,
+   "price": 573,
+   "bag_fee": true,
+   "key": "WS383+WS229",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 12:40",
+   "arr": "2027-06-21 16:10",
+   "valid": false,
+   "reject": "需要转机（有直飞可选）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "WS 383",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YYZ",
+     "to": "YWG",
+     "dep": "2027-06-21 12:40",
+     "arr": "2027-06-21 14:25",
+     "duration": 165,
+     "aircraft": "Boeing 737MAX 8 Passenger",
+     "class": "Economy"
+    },
+    {
+     "flight": "WS 229",
+     "airline": "WestJet",
+     "airline_cn": "西捷航空",
+     "from": "YWG",
+     "to": "YYC",
+     "dep": "2027-06-21 14:55",
+     "arr": "2027-06-21 16:10",
+     "duration": 135,
+     "aircraft": "Boeing 737",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 592,
+   "bag_fee": true,
+   "key": "AC135",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 08:30",
+   "arr": "2027-06-21 10:46",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 135",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 08:30",
+     "arr": "2027-06-21 10:46",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 264,
+   "price": 681,
+   "bag_fee": true,
+   "key": "PD353",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 09:35",
+   "arr": "2027-06-21 11:59",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "PD 353",
+     "airline": "Porter Airlines",
+     "airline_cn": "波特航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 09:35",
+     "arr": "2027-06-21 11:59",
+     "duration": 264,
+     "aircraft": "Embraer 195 E2",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 264,
+   "price": 681,
+   "bag_fee": true,
+   "key": "PD357",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 13:25",
+   "arr": "2027-06-21 15:49",
+   "valid": false,
+   "reject": "不是上午起飞（13:25起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "PD 357",
+     "airline": "Porter Airlines",
+     "airline_cn": "波特航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 13:25",
+     "arr": "2027-06-21 15:49",
+     "duration": 264,
+     "aircraft": "Embraer 195 E2",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 264,
+   "price": 681,
+   "bag_fee": true,
+   "key": "PD361",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 18:55",
+   "arr": "2027-06-21 21:19",
+   "valid": false,
+   "reject": "不是上午起飞（18:55起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "PD 361",
+     "airline": "Porter Airlines",
+     "airline_cn": "波特航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 18:55",
+     "arr": "2027-06-21 21:19",
+     "duration": 264,
+     "aircraft": "Embraer 195 E2",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [
+    {
+     "airport": "YOW",
+     "duration": 58,
+     "overnight": false
+    }
+   ],
+   "total_duration": 381,
+   "price": 710,
+   "bag_fee": true,
+   "key": "AC7870+AC353",
+   "from": "YTZ",
+   "to": "YYC",
+   "dep": "2027-06-21 15:35",
+   "arr": "2027-06-21 19:56",
+   "valid": false,
+   "reject": "需要转机（有直飞可选）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 7870",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YTZ",
+     "to": "YOW",
+     "dep": "2027-06-21 15:35",
+     "arr": "2027-06-21 16:32",
+     "duration": 57,
+     "aircraft": "De Havilland-Bombardier Dash-8",
+     "class": "Economy"
+    },
+    {
+     "flight": "AC 353",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YOW",
+     "to": "YYC",
+     "dep": "2027-06-21 17:30",
+     "arr": "2027-06-21 19:56",
+     "duration": 266,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 723,
+   "bag_fee": true,
+   "key": "AC131",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 06:15",
+   "arr": "2027-06-21 08:31",
+   "valid": true,
+   "reject": null,
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 131",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 06:15",
+     "arr": "2027-06-21 08:31",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 723,
+   "bag_fee": true,
+   "key": "AC155",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 20:30",
+   "arr": "2027-06-21 22:46",
+   "valid": false,
+   "reject": "不是上午起飞（20:30起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 155",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 20:30",
+     "arr": "2027-06-21 22:46",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 723,
+   "bag_fee": true,
+   "key": "AC157",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 21:30",
+   "arr": "2027-06-21 23:46",
+   "valid": false,
+   "reject": "不是上午起飞（21:30起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 157",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 21:30",
+     "arr": "2027-06-21 23:46",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 767,
+   "bag_fee": true,
+   "key": "AC151",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 16:30",
+   "arr": "2027-06-21 18:46",
+   "valid": false,
+   "reject": "不是上午起飞（16:30起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 151",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 16:30",
+     "arr": "2027-06-21 18:46",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 769,
+   "bag_fee": true,
+   "key": "AC153",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 18:30",
+   "arr": "2027-06-21 20:46",
+   "valid": false,
+   "reject": "不是上午起飞（18:30起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 153",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 18:30",
+     "arr": "2027-06-21 20:46",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  },
+  {
+   "layovers": [],
+   "total_duration": 256,
+   "price": 826,
+   "bag_fee": true,
+   "key": "AC145",
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-06-21 14:00",
+   "arr": "2027-06-21 16:16",
+   "valid": false,
+   "reject": "不是上午起飞（14:00起飞）",
+   "trip": "E",
+   "segments": [
+    {
+     "flight": "AC 145",
+     "airline": "Air Canada",
+     "airline_cn": "加拿大航空",
+     "from": "YYZ",
+     "to": "YYC",
+     "dep": "2027-06-21 14:00",
+     "arr": "2027-06-21 16:16",
+     "duration": 256,
+     "aircraft": "Airbus A321",
+     "class": "Economy"
+    }
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "trip": "E",
+   "key": "E|AC137|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "AC 137",
+      "airline": "Air Canada",
+      "airline_cn": "加拿大航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:16",
+      "duration": 256,
+      "aircraft": "Airbus A321",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 256,
+    "price": 554,
+    "bag_fee": true,
+    "key": "AC137",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:16",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 582,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 582,
+   "price_est": false,
+   "bag_out": 45,
+   "bag_ret": 55,
+   "total_minutes": 491,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 682,
+   "time_score": 8.18,
+   "overall_score": 89.0
+  },
+  {
+   "trip": "E",
+   "key": "E|WS627|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 627",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 06:15",
+      "arr": "2027-06-21 08:35",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS627",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 06:15",
+    "arr": "2027-06-21 08:35",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "time_score": 8.25,
+   "overall_score": 99.1
+  },
+  {
+   "trip": "E",
+   "key": "E|WS627|WS650",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 627",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 06:15",
+      "arr": "2027-06-21 08:35",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS627",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 06:15",
+    "arr": "2027-06-21 08:35",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 650",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:15",
+      "arr": "2027-06-26 00:10",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS650",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:15",
+    "arr": "2027-06-26 00:10"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS627|WS652",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 627",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 06:15",
+      "arr": "2027-06-21 08:35",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS627",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 06:15",
+    "arr": "2027-06-21 08:35",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 652",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 19:10",
+      "arr": "2027-06-26 01:05",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS652",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 19:10",
+    "arr": "2027-06-26 01:05"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS627|WS660",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 627",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 06:15",
+      "arr": "2027-06-21 08:35",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS627",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 06:15",
+    "arr": "2027-06-21 08:35",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 660",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 23:50",
+      "arr": "2027-06-26 05:45",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS660",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 23:50",
+    "arr": "2027-06-26 05:45"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|AC141|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "AC 141",
+      "airline": "Air Canada",
+      "airline_cn": "加拿大航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:16",
+      "duration": 256,
+      "aircraft": "Airbus A321",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 256,
+    "price": 554,
+    "bag_fee": true,
+    "key": "AC141",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:16",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 582,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 582,
+   "price_est": false,
+   "bag_out": 45,
+   "bag_ret": 55,
+   "total_minutes": 491,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 682,
+   "time_score": 8.18,
+   "overall_score": 89.0
+  },
+  {
+   "trip": "E",
+   "key": "E|WS631|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 631",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 07:00",
+      "arr": "2027-06-21 09:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS631",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 07:00",
+    "arr": "2027-06-21 09:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "time_score": 8.25,
+   "overall_score": 99.1
+  },
+  {
+   "trip": "E",
+   "key": "E|WS631|WS650",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 631",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 07:00",
+      "arr": "2027-06-21 09:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS631",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 07:00",
+    "arr": "2027-06-21 09:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 650",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:15",
+      "arr": "2027-06-26 00:10",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS650",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:15",
+    "arr": "2027-06-26 00:10"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS631|WS652",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 631",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 07:00",
+      "arr": "2027-06-21 09:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS631",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 07:00",
+    "arr": "2027-06-21 09:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 652",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 19:10",
+      "arr": "2027-06-26 01:05",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS652",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 19:10",
+    "arr": "2027-06-26 01:05"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS631|WS660",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 631",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 07:00",
+      "arr": "2027-06-21 09:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS631",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 07:00",
+    "arr": "2027-06-21 09:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 660",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 23:50",
+      "arr": "2027-06-26 05:45",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS660",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 23:50",
+    "arr": "2027-06-26 05:45"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|AC135|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "AC 135",
+      "airline": "Air Canada",
+      "airline_cn": "加拿大航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 08:30",
+      "arr": "2027-06-21 10:46",
+      "duration": 256,
+      "aircraft": "Airbus A321",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 256,
+    "price": 592,
+    "bag_fee": true,
+    "key": "AC135",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 08:30",
+    "arr": "2027-06-21 10:46",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 620,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 620,
+   "price_est": false,
+   "bag_out": 45,
+   "bag_ret": 55,
+   "total_minutes": 491,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 720,
+   "time_score": 8.18,
+   "overall_score": 85.6
+  },
+  {
+   "trip": "E",
+   "key": "E|WS633|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 633",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 09:00",
+      "arr": "2027-06-21 11:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS633",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 09:00",
+    "arr": "2027-06-21 11:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "time_score": 8.25,
+   "overall_score": 99.1
+  },
+  {
+   "trip": "E",
+   "key": "E|WS633|WS650",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 633",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 09:00",
+      "arr": "2027-06-21 11:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS633",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 09:00",
+    "arr": "2027-06-21 11:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 650",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:15",
+      "arr": "2027-06-26 00:10",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS650",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:15",
+    "arr": "2027-06-26 00:10"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS633|WS652",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 633",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 09:00",
+      "arr": "2027-06-21 11:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS633",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 09:00",
+    "arr": "2027-06-21 11:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 652",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 19:10",
+      "arr": "2027-06-26 01:05",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS652",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 19:10",
+    "arr": "2027-06-26 01:05"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS633|WS660",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 633",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 09:00",
+      "arr": "2027-06-21 11:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS633",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 09:00",
+    "arr": "2027-06-21 11:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 660",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 23:50",
+      "arr": "2027-06-26 05:45",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS660",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 23:50",
+    "arr": "2027-06-26 05:45"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS635|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 635",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS635",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "time_score": 8.25,
+   "overall_score": 99.1
+  },
+  {
+   "trip": "E",
+   "key": "E|WS635|WS650",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 635",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS635",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 650",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:15",
+      "arr": "2027-06-26 00:10",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS650",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:15",
+    "arr": "2027-06-26 00:10"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS635|WS652",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 635",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS635",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 652",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 19:10",
+      "arr": "2027-06-26 01:05",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS652",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 19:10",
+    "arr": "2027-06-26 01:05"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS635|WS660",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 635",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS635",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 660",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 23:50",
+      "arr": "2027-06-26 05:45",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS660",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 23:50",
+    "arr": "2027-06-26 05:45"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS637|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 637",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:50",
+      "arr": "2027-06-21 13:10",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS637",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:50",
+    "arr": "2027-06-21 13:10",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "time_score": 8.25,
+   "overall_score": 99.1
+  },
+  {
+   "trip": "E",
+   "key": "E|WS637|WS650",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 637",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:50",
+      "arr": "2027-06-21 13:10",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS637",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:50",
+    "arr": "2027-06-21 13:10",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 650",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:15",
+      "arr": "2027-06-26 00:10",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS650",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:15",
+    "arr": "2027-06-26 00:10"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS637|WS652",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 637",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:50",
+      "arr": "2027-06-21 13:10",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS637",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:50",
+    "arr": "2027-06-21 13:10",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 652",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 19:10",
+      "arr": "2027-06-26 01:05",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS652",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 19:10",
+    "arr": "2027-06-26 01:05"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS637|WS660",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 637",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:50",
+      "arr": "2027-06-21 13:10",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS637",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:50",
+    "arr": "2027-06-21 13:10",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 660",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 23:50",
+      "arr": "2027-06-26 05:45",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS660",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 23:50",
+    "arr": "2027-06-26 05:45"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS639|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 639",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS639",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "time_score": 8.25,
+   "overall_score": 99.1
+  },
+  {
+   "trip": "E",
+   "key": "E|WS639|WS650",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 639",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS639",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 650",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:15",
+      "arr": "2027-06-26 00:10",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS650",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:15",
+    "arr": "2027-06-26 00:10"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS639|WS652",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 639",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS639",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 652",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 19:10",
+      "arr": "2027-06-26 01:05",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS652",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 19:10",
+    "arr": "2027-06-26 01:05"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  },
+  {
+   "trip": "E",
+   "key": "E|WS639|WS660",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 639",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS639",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "WS 660",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 23:50",
+      "arr": "2027-06-26 05:45",
+      "duration": 235,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 573,
+    "bag_fee": true,
+    "key": "WS660",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 23:50",
+    "arr": "2027-06-26 05:45"
+   },
+   "ticket_price": 573,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 50,
+   "total_minutes": 495,
+   "arr_penalty": 0,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 673,
+   "time_score": 8.25,
+   "overall_score": 88.9
+  }
+ ],
+ "rank_all": {
+  "time": [
+   "E|AC137|F8624",
+   "E|AC141|F8624",
+   "E|AC135|F8624",
+   "E|WS627|F8624",
+   "E|WS631|F8624"
+  ],
+  "price": [
+   "E|WS627|F8624",
+   "E|WS631|F8624",
+   "E|WS633|F8624",
+   "E|WS635|F8624",
+   "E|WS637|F8624"
+  ],
+  "overall": [
+   "E|WS627|F8624",
+   "E|WS631|F8624",
+   "E|WS633|F8624",
+   "E|WS635|F8624",
+   "E|WS637|F8624"
+  ]
+ },
+ "rejected": {
+  "不是上午起飞（13:30起飞）": 1,
+  "不是上午起飞（15:50起飞）": 1,
+  "不是上午起飞（18:30起飞）": 2,
+  "不是上午起飞（20:00起飞）": 1,
+  "不是上午起飞（22:25起飞）": 1,
+  "不是上午起飞（13:55起飞）": 1,
+  "不是上午起飞（15:15起飞）": 1,
+  "不是上午起飞（21:30起飞）": 2,
+  "需要转机（有直飞可选）": 2,
+  "不是上午起飞（13:25起飞）": 1,
+  "不是上午起飞（18:55起飞）": 1,
+  "不是上午起飞（20:30起飞）": 1,
+  "不是上午起飞（16:30起飞）": 1,
+  "不是上午起飞（14:00起飞）": 1,
+  "回程不是晚上起飞（00:45起飞）": 11,
+  "回程不是晚上起飞（07:00起飞）": 23,
+  "回程不是晚上起飞（13:20起飞）": 11,
+  "回程不是晚上起飞（15:30起飞）": 4,
+  "回程不是晚上起飞（00:15起飞）": 4,
+  "回程不是晚上起飞（01:10起飞）": 4,
+  "回程不是晚上起飞（06:00起飞）": 12,
+  "回程不是晚上起飞（17:30起飞）": 4,
+  "回程不是晚上起飞（12:30起飞）": 4,
+  "回程不是晚上起飞（13:30起飞）": 4,
+  "回程不是晚上起飞（08:00起飞）": 4,
+  "回程不是晚上起飞（11:15起飞）": 8,
+  "回程不是晚上起飞（01:00起飞）": 8,
+  "回程不是晚上起飞（08:20起飞）": 8,
+  "回程不是晚上起飞（15:20起飞）": 8,
+  "回程不是晚上起飞（16:50起飞）": 8,
+  "回程不是晚上起飞（09:35起飞）": 8,
+  "回程不是晚上起飞（14:10起飞）": 8,
+  "回程需要转机（有直飞可选）": 2
+ },
+ "airports": {
+  "YYZ": "多伦多皮尔逊",
+  "YTZ": "多伦多市中心岛机场",
+  "YYC": "卡尔加里",
+  "YVR": "温哥华",
+  "PVG": "上海浦东",
+  "SHA": "上海虹桥",
+  "HGH": "杭州萧山",
+  "PEK": "北京首都",
+  "PKX": "北京大兴",
+  "CAN": "广州白云",
+  "SZX": "深圳宝安",
+  "CTU": "成都双流",
+  "TFU": "成都天府",
+  "CKG": "重庆江北",
+  "XMN": "厦门高崎",
+  "TAO": "青岛胶东",
+  "NKG": "南京禄口",
+  "HKG": "香港",
+  "MFM": "澳门",
+  "ICN": "首尔仁川",
+  "GMP": "首尔金浦",
+  "NRT": "东京成田",
+  "HND": "东京羽田",
+  "KIX": "大阪关西",
+  "NGO": "名古屋",
+  "YUL": "蒙特利尔",
+  "YEG": "埃德蒙顿",
+  "DOH": "多哈",
+  "DXB": "迪拜",
+  "AUH": "阿布扎比",
+  "YOW": "渥太华",
+  "YWG": "温尼伯",
+  "TPE": "台北桃园",
+  "SEA": "西雅图",
+  "SFO": "旧金山",
+  "LAX": "洛杉矶",
+  "JFK": "纽约肯尼迪",
+  "ORD": "芝加哥",
+  "DTW": "底特律"
+ },
+ "probe_notes": [
+  {
+   "trip": "E",
+   "out": "AC137",
+   "out_price": 554,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 1,
+   "returns_seen": 13,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 554,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 568,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 582,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC148",
+     "price": 782,
+     "reason": "不是晚上起飞（15:30起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC156",
+     "price": 782,
+     "reason": "不是晚上起飞（00:15起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS627",
+   "out_price": 426,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 4,
+   "returns_seen": 16,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "AC141",
+   "out_price": 554,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 1,
+   "returns_seen": 13,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 554,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 568,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 582,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC148",
+     "price": 782,
+     "reason": "不是晚上起飞（15:30起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC156",
+     "price": 782,
+     "reason": "不是晚上起飞（00:15起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS631",
+   "out_price": 426,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 4,
+   "returns_seen": 16,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "AC135",
+   "out_price": 592,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 1,
+   "returns_seen": 13,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 592,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 606,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 620,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC156",
+     "price": 820,
+     "reason": "不是晚上起飞（00:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC158",
+     "price": 820,
+     "reason": "不是晚上起飞（01:10起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS633",
+   "out_price": 426,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 4,
+   "returns_seen": 16,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "AC131",
+   "out_price": 723,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 0,
+   "returns_seen": 11,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "AC152",
+     "price": 723,
+     "reason": "不是晚上起飞（17:30起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC156",
+     "price": 723,
+     "reason": "不是晚上起飞（00:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC158",
+     "price": 723,
+     "reason": "不是晚上起飞（01:10起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC130",
+     "price": 723,
+     "reason": "不是晚上起飞（06:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "AC132",
+     "price": 723,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS635",
+   "out_price": 426,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 4,
+   "returns_seen": 16,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS637",
+   "out_price": 426,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 4,
+   "returns_seen": 16,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS639",
+   "out_price": 426,
+   "out_valid": true,
+   "out_reject": null,
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 4,
+   "returns_seen": 16,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS641",
+   "out_price": 426,
+   "out_valid": false,
+   "out_reject": "不是上午起飞（13:30起飞）",
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 0,
+   "returns_seen": 12,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  },
+  {
+   "trip": "E",
+   "out": "WS645",
+   "out_price": 426,
+   "out_valid": false,
+   "out_reject": "不是上午起飞（15:50起飞）",
+   "out_from": "YYZ",
+   "out_to": "YYC",
+   "valid_returns": 0,
+   "returns_seen": 12,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQ1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "rejected_returns": [
+    {
+     "ret": "F8628",
+     "price": 426,
+     "reason": "不是晚上起飞（00:45起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8626",
+     "price": 440,
+     "reason": "不是晚上起飞（07:00起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "F8622",
+     "price": 454,
+     "reason": "不是晚上起飞（13:20起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS636",
+     "price": 573,
+     "reason": "不是晚上起飞（11:15起飞）",
+     "layovers": []
+    },
+    {
+     "ret": "WS622",
+     "price": 573,
+     "reason": "不是晚上起飞（01:00起飞）",
+     "layovers": []
+    }
+   ]
+  }
+ ],
+ "excluded_pairs": [
+  {
+   "trip": "E",
+   "key": "E|WS627|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 627",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 06:15",
+      "arr": "2027-06-21 08:35",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS627",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 06:15",
+    "arr": "2027-06-21 08:35",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS631|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 631",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 07:00",
+      "arr": "2027-06-21 09:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS631",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 07:00",
+    "arr": "2027-06-21 09:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS633|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 633",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 09:00",
+      "arr": "2027-06-21 11:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS633",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 09:00",
+    "arr": "2027-06-21 11:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS635|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 635",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS635",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS637|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 637",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:50",
+      "arr": "2027-06-21 13:10",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS637",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:50",
+    "arr": "2027-06-21 13:10",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS639|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 639",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS639",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS641|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 641",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 13:30",
+      "arr": "2027-06-21 15:50",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS641",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 13:30",
+    "arr": "2027-06-21 15:50",
+    "valid": false,
+    "reject": "不是上午起飞（13:30起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 4,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "去程不是上午起飞（13:30起飞）；回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS645|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 645",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 15:50",
+      "arr": "2027-06-21 18:10",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS645",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 15:50",
+    "arr": "2027-06-21 18:10",
+    "valid": false,
+    "reject": "不是上午起飞（15:50起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 426,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 426,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 490,
+   "arr_penalty": 4,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQ1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 531,
+   "reject": "去程不是上午起飞（15:50起飞）；回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS627|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 627",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 06:15",
+      "arr": "2027-06-21 08:35",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS627",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 06:15",
+    "arr": "2027-06-21 08:35",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS631|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 631",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 07:00",
+      "arr": "2027-06-21 09:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS631",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 07:00",
+    "arr": "2027-06-21 09:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS633|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 633",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 09:00",
+      "arr": "2027-06-21 11:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS633",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 09:00",
+    "arr": "2027-06-21 11:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS635|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 635",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS635",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS637|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 637",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:50",
+      "arr": "2027-06-21 13:10",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS637",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:50",
+    "arr": "2027-06-21 13:10",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS639|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 639",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS639",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS641|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 641",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 13:30",
+      "arr": "2027-06-21 15:50",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS641",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 13:30",
+    "arr": "2027-06-21 15:50",
+    "valid": false,
+    "reject": "不是上午起飞（13:30起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 4,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "去程不是上午起飞（13:30起飞）；回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS645|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 645",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 15:50",
+      "arr": "2027-06-21 18:10",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS645",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 15:50",
+    "arr": "2027-06-21 18:10",
+    "valid": false,
+    "reject": "不是上午起飞（15:50起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 440,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 440,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 4,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQ1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 545,
+   "reject": "去程不是上午起飞（15:50起飞）；回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS627|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 627",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 06:15",
+      "arr": "2027-06-21 08:35",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS627",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 06:15",
+    "arr": "2027-06-21 08:35",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjI3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS631|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 631",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 07:00",
+      "arr": "2027-06-21 09:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS631",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 07:00",
+    "arr": "2027-06-21 09:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS633|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 633",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 09:00",
+      "arr": "2027-06-21 11:20",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS633",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 09:00",
+    "arr": "2027-06-21 11:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjMzagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS635|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 635",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS635",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS637|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 637",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:50",
+      "arr": "2027-06-21 13:10",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS637",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:50",
+    "arr": "2027-06-21 13:10",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS639|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 639",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:20",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS639",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:20",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjM5agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS641|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 641",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 13:30",
+      "arr": "2027-06-21 15:50",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS641",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 13:30",
+    "arr": "2027-06-21 15:50",
+    "valid": false,
+    "reject": "不是上午起飞（13:30起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 4,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "去程不是上午起飞（13:30起飞）；回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS641|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 641",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 13:30",
+      "arr": "2027-06-21 15:50",
+      "duration": 260,
+      "aircraft": "Boeing 737",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS641",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 13:30",
+    "arr": "2027-06-21 15:50",
+    "valid": false,
+    "reject": "不是上午起飞（13:30起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "去程不是上午起飞（13:30起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS645|F8622",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 645",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 15:50",
+      "arr": "2027-06-21 18:10",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS645",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 15:50",
+    "arr": "2027-06-21 18:10",
+    "valid": false,
+    "reject": "不是上午起飞（15:50起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 622",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 13:20",
+      "arr": "2027-06-25 19:15",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8622",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 13:20",
+    "arr": "2027-06-25 19:15"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 4,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "下午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQ1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "去程不是上午起飞（15:50起飞）；回程不是晚上起飞（13:20起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|WS645|F8624",
+   "out": {
+    "segments": [
+     {
+      "flight": "WS 645",
+      "airline": "WestJet",
+      "airline_cn": "西捷航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 15:50",
+      "arr": "2027-06-21 18:10",
+      "duration": 260,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 260,
+    "price": 426,
+    "bag_fee": true,
+    "key": "WS645",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 15:50",
+    "arr": "2027-06-21 18:10",
+    "valid": false,
+    "reject": "不是上午起飞（15:50起飞）"
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 624",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 18:25",
+      "arr": "2027-06-26 00:20",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 454,
+    "bag_fee": true,
+    "key": "F8624",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 18:25",
+    "arr": "2027-06-26 00:20"
+   },
+   "ticket_price": 454,
+   "price_est": false,
+   "bag_out": 50,
+   "bag_ret": 55,
+   "total_minutes": 495,
+   "arr_penalty": 2,
+   "arr_slot": "下午",
+   "out_slot": "下午",
+   "ret_slot": "晚上",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJXUzIDNjQ1agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 559,
+   "reject": "去程不是上午起飞（15:50起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|AC137|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "AC 137",
+      "airline": "Air Canada",
+      "airline_cn": "加拿大航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:16",
+      "duration": 256,
+      "aircraft": "Airbus A321",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 256,
+    "price": 554,
+    "bag_fee": true,
+    "key": "AC137",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:16",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 554,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 554,
+   "price_est": false,
+   "bag_out": 45,
+   "bag_ret": 55,
+   "total_minutes": 486,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 654,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|AC141|F8628",
+   "out": {
+    "segments": [
+     {
+      "flight": "AC 141",
+      "airline": "Air Canada",
+      "airline_cn": "加拿大航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:16",
+      "duration": 256,
+      "aircraft": "Airbus A321",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 256,
+    "price": 554,
+    "bag_fee": true,
+    "key": "AC141",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:16",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 628",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 00:45",
+      "arr": "2027-06-25 06:35",
+      "duration": 230,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 230,
+    "price": 554,
+    "bag_fee": true,
+    "key": "F8628",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 00:45",
+    "arr": "2027-06-25 06:35"
+   },
+   "ticket_price": 554,
+   "price_est": false,
+   "bag_out": 45,
+   "bag_ret": 55,
+   "total_minutes": 486,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "清晨",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 654,
+   "reject": "回程不是晚上起飞（00:45起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|AC137|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "AC 137",
+      "airline": "Air Canada",
+      "airline_cn": "加拿大航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 10:00",
+      "arr": "2027-06-21 12:16",
+      "duration": 256,
+      "aircraft": "Airbus A321",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 256,
+    "price": 554,
+    "bag_fee": true,
+    "key": "AC137",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 10:00",
+    "arr": "2027-06-21 12:16",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 568,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 568,
+   "price_est": false,
+   "bag_out": 45,
+   "bag_ret": 55,
+   "total_minutes": 491,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTM3agcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 668,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  },
+  {
+   "trip": "E",
+   "key": "E|AC141|F8626",
+   "out": {
+    "segments": [
+     {
+      "flight": "AC 141",
+      "airline": "Air Canada",
+      "airline_cn": "加拿大航空",
+      "from": "YYZ",
+      "to": "YYC",
+      "dep": "2027-06-21 12:00",
+      "arr": "2027-06-21 14:16",
+      "duration": 256,
+      "aircraft": "Airbus A321",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 256,
+    "price": 554,
+    "bag_fee": true,
+    "key": "AC141",
+    "from": "YYZ",
+    "to": "YYC",
+    "dep": "2027-06-21 12:00",
+    "arr": "2027-06-21 14:16",
+    "valid": true,
+    "reject": null
+   },
+   "ret": {
+    "segments": [
+     {
+      "flight": "F8 626",
+      "airline": "Flair Airlines",
+      "airline_cn": "Flair航空（廉价）",
+      "from": "YYC",
+      "to": "YYZ",
+      "dep": "2027-06-25 07:00",
+      "arr": "2027-06-25 12:55",
+      "duration": 235,
+      "aircraft": "Boeing 737MAX 8 Passenger",
+      "class": "Economy"
+     }
+    ],
+    "layovers": [],
+    "total_duration": 235,
+    "price": 568,
+    "bag_fee": true,
+    "key": "F8626",
+    "from": "YYC",
+    "to": "YYZ",
+    "dep": "2027-06-25 07:00",
+    "arr": "2027-06-25 12:55"
+   },
+   "ticket_price": 568,
+   "price_est": false,
+   "bag_out": 45,
+   "bag_ret": 55,
+   "total_minutes": 491,
+   "arr_penalty": 2,
+   "arr_slot": "上午",
+   "out_slot": "上午",
+   "ret_slot": "上午",
+   "bag_fee": true,
+   "gf_url": "https://www.google.com/travel/flights?hl=en&gl=ca&curr=CAD&tfs=CBwQAhpIEgoyMDI3LTA2LTIxIh8KA1lZWhIKMjAyNy0wNi0yMRoDWVlDKgJBQzIDMTQxagcIARIDWVlaagcIARIDWVRacgcIARIDWVlDGicSCjIwMjctMDYtMjVqBwgBEgNZWUNyBwgBEgNZWVpyBwgBEgNZVFpAAUgBagIQAXABmAEB&tfu=EgIIAQ",
+   "out_date": "2027-06-21",
+   "ret_date": "2027-06-25",
+   "price": 668,
+   "reject": "回程不是晚上起飞（07:00起飞）"
+  }
+ ],
+ "quota": {
+  "plan_name": "Free Plan",
+  "searches_per_month": 250,
+  "plan_searches_left": 225,
+  "this_month_usage": 25,
+  "total_searches_left": 225
+ },
+ "changes": []
+}
