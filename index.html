@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>爸妈多伦多⇄卡尔加里机票追踪</title>
+<title>爸妈卡尔加里之行：机票和旅行团</title>
 <style>
 :root{--bg:#f6f5f1;--card:#fff;--ink:#1d1f23;--muted:#6b6f76;--line:#e4e2dc;--accent:#b4232c;--good:#1f7a4d;--warn:#a5620a;--chip:#f0eee8}
 @media (prefers-color-scheme:dark){:root{--bg:#16171a;--card:#202226;--ink:#ecebe7;--muted:#9a9ea6;--line:#33363c;--accent:#ef6b6b;--good:#5fc38f;--warn:#e0a54a;--chip:#2a2c31}}
@@ -59,7 +59,14 @@ details.more[open] > summary::before{content:"▾ "}
 .page{display:none}
 body[data-page="fav"] .page[data-page="fav"],body[data-page="overall"] .page[data-page="overall"],
 body[data-page="time"] .page[data-page="time"],body[data-page="price"] .page[data-page="price"],
-body[data-page="more"] .page[data-page="more"]{display:block}
+body[data-page="more"] .page[data-page="more"],body[data-page="tours"] .page[data-page="tours"]{display:block}
+body[data-page="tours"] .flt,body[data-page="tours"] #tabs{display:none}
+.tfil{display:flex;flex-direction:column;gap:8px;margin:10px 0 14px}
+.tfil button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 12px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.tfil button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tn{font-size:16px;font-weight:600;line-height:1.4}
+.td{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin-top:8px;font-size:14px}
+.td b{white-space:nowrap}.td .ok{color:var(--good)}.td .no{color:var(--muted)}
 .pnav{position:sticky;top:0;z-index:5;display:flex;gap:4px;overflow-x:auto;background:var(--bg);margin:14px -16px 0;padding:8px 16px;border-bottom:1px solid var(--line);scrollbar-width:none}
 .pnav::-webkit-scrollbar{display:none}
 .pnav a{flex:none;padding:8px 14px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
@@ -119,10 +126,11 @@ svg text{fill:var(--muted);font-size:11px}
 </head>
 <body>
 <div class="wrap">
-  <h1>爸妈多伦多⇄卡尔加里机票追踪</h1>
-  <div class="sub">多伦多 ⇄ 卡尔加里 · 2027年6月21日上午去 · 6月25日晚上回 · 经济舱 · 每人含1件托运＋1件随身 · 直飞优先 · <span id="upd">加载中…</span></div>
+  <h1>爸妈卡尔加里之行：机票和旅行团</h1>
+  <div class="sub flt">多伦多 ⇄ 卡尔加里 · 2027年6月21日上午去 · 6月25日晚上回 · 经济舱 · 每人含1件托运＋1件随身 · 直飞优先 · <span id="upd">加载中…</span></div>
 
   <nav class="pnav" id="pnav">
+    <a href="#tours" data-p="tours">旅行团</a>
     <a href="#fav" data-p="fav">收藏夹</a>
     <a href="#overall" data-p="overall">综合最佳前十</a>
     <a href="#time" data-p="time">飞行时间最短前十</a>
@@ -131,6 +139,23 @@ svg text{fill:var(--muted);font-size:11px}
   </nav>
 
   <div class="tabs" id="tabs"></div>
+
+  <div class="page" data-page="tours">
+  <h2>卡尔加里当地旅行团 <small id="tsub"></small></h2>
+  <div class="tfil" id="tfil"></div>
+  <div id="tlist"></div>
+  <h2>6月团期还没公布的团 <small>以后可以再看，暂时不能确定有没有合适日期</small></h2>
+  <div class="card" id="tpend"></div>
+  <h2>旅行团说明</h2>
+  <div class="card note"><ul>
+    <li>筛选条件：从卡尔加里出发并回到卡尔加里，全程4天或5天，出发和结束都在2027年6月19日到27日之间（含这两天）。</li>
+    <li>价格是<b>两人住一间房时每人的价格</b>。“估算总价”加上了能查到的税、小费和必付项目，每张卡片里写了怎么算的。</li>
+    <li>Calgary Tours 的国家公园门票和早餐是下单时必选的，但金额要到下单时才显示，所以<b>没有算进估算总价</b>，订之前请问清楚。</li>
+    <li>“配得上机票”按现在的机票计划判断：6月21日上午到卡尔加里，6月25日晚上飞回多伦多。</li>
+    <li>团期和价格是人工查的，<b>不会自动更新</b>，付款前请以旅行社网站为准。旅行社标的是早鸟价，之后可能会涨。</li>
+    <li>大多数团临近出发退订要扣钱，例如 Calgary Tours 出发前32天以上扣10%，15–31天扣60%，14天内不退；含费尔蒙酒店的团确认后完全不能退改。</li>
+  </ul></div>
+  </div>
 
   <div class="page" data-page="fav">
   <h2>收藏夹 <small>任何人打开网站都能看到和修改，价格每次刷新自动更新</small></h2>
@@ -461,7 +486,7 @@ function pairHtml(p,i,extra,withDec){
     <div class="note">行李和退改签是按航司经济舱的一般规定整理的，不是这张票的实际规则，付款前请在订票页面核实“票价规则”。点航班号可看历史准点。</div>
     ${linksHtml(p)}
   </details></div>`}
-const PAGES=["fav","overall","time","price","more"];
+const PAGES=["fav","overall","time","price","more","tours"];
 function showPage(){
   let pg=(location.hash||"").slice(1); if(!PAGES.includes(pg)) pg="overall";
   document.body.dataset.page=pg;
@@ -546,6 +571,47 @@ function renderChanges(){
   if(!items.length){$("#changes").innerHTML=`<div class="empty">暂无变化记录（至少需要两次查询）</div>`;return}
   const cls={"降价":"down","涨价":"up","新增航班":"new","航班消失":"gone","最优解更新":""};
   $("#changes").innerHTML=items.slice(0,40).map(c=>`<div class="chg"><span class="tag ${cls[c.type]||""}">${c.type}</span><div>${c.detail}<div class="note">${new Date(c.time).toLocaleString("zh-CN",{hour12:false})}</div></div></div>`).join("")}
+// ===== 旅行团（data/tours.json，人工核对，不随机票自动刷新）=====
+let TD=null,tDays=0,tFit=false,tSort="fit";
+const FLY={out:"2027-06-21",back:"2027-06-25"};   // 机票计划，改日期时一起改
+const addDay=(d,n)=>{const x=new Date(d+"T00:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+const WD="日一二三四五六";
+const dlab=d=>`${md(d)}（周${WD[new Date(d+"T00:00:00Z").getUTCDay()]}）`;
+function tourFit(t,s){
+  const e=addDay(s,t.days-1);
+  if(s<FLY.out||e>FLY.back){
+    const w=[];if(s<FLY.out)w.push(`去程要改到${md(s)}当天早上或更早`);if(e>FLY.back)w.push(`回程要改到${md(e)}晚上或之后`);
+    return {ok:false,e,txt:"配不上现在的机票，"+w.join("，")};}
+  const w=[];
+  if(s>FLY.out)w.push(`${md(FLY.out)}到后要自己多订${dayDiff(FLY.out,s)}晚酒店`);
+  if(e<FLY.back)w.push(`结束后要自己多订${dayDiff(e,FLY.back)}晚酒店，${md(FLY.back)}白天休息，晚上任何一班都能坐`);
+  else w.push((t.advice?`旅行社建议订${t.advice}的航班`:"官网没写几点结束，订之前要问清楚")+"，稳妥的只有23:50的西捷 WS660，第二天早上5:45到多伦多");
+  return {ok:true,e,txt:w.join("；")};}
+function tourHtml(t){
+  const ds=t.depart.map(s=>[s,tourFit(t,s)]).sort((a,b)=>b[1].ok-a[1].ok||(a[0]<b[0]?-1:1)),ok=ds.some(x=>x[1].ok);
+  return `<div class="card fc"><div class="fc-h"><div class="fc-tags">${ok?'<span class="tg new">配得上机票</span>':'<span class="tg">要改机票</span>'}<span class="tg">${t.days}天</span><span class="tg ${/中文/.test(t.lang)?"g":"w"}">${/中文/.test(t.lang)?"有中文":"英文团"}</span>${t.tags.map(x=>`<span class="tg">${x}</span>`).join("")}</div>
+    <div class="fc-p">${t.cur}${t.price}<small>每人，两人一间</small></div></div>
+    <div class="tn">${t.name}</div>
+    <div class="td">${ds.map(([s,f])=>`<b>${dlab(s)}–${md(f.e)}</b><span class="${f.ok?"ok":"no"}">${f.txt}</span>`).join("")}</div>
+    <div class="fc-b"><span class="meta">估算总价约 C$${t.est}／人 · ${t.op}</span><div class="links" style="margin:0"><a href="${t.url}" target="_blank" rel="noopener">看团期和预订 ↗</a></div></div>
+    <details class="fc-d"><summary>每天行程、酒店和费用</summary>
+      <div class="dh">行程${t.itin_for?`（${t.itin_for}，其他日期顺序可能不同）`:""}</div><ul>${t.itin.length>1?t.itin.map((x,i)=>`<li>第${i+1}天：${x}</li>`).join(""):`<li>${t.itin[0]}</li>`}</ul>
+      <div class="dh">住宿和接机</div><ul><li>${t.hotel}</li><li>${t.pickup}</li><li>语言：${t.lang}</li></ul>
+      <div class="dh">费用</div><ul><li>估算：${t.est_note}</li><li>团费包含：${t.inc}</li><li>另外付：${t.exc}</li><li>团号：${t.id}</li></ul></details></div>`}
+function renderTours(){
+  if(!TD){$("#tlist").innerHTML=`<div class="card empty">旅行团数据暂时读不出来，请刷新页面</div>`;return}
+  const best=t=>t.depart.some(s=>tourFit(t,s).ok);
+  const nfit=TD.tours.filter(best).length;
+  $("#tsub").textContent=`2027年6月19日到27日 · 4天或5天 · 查到${TD.tours.length}个团，${nfit}个配得上现在的机票 · ${TD.checked.replace(/-/g,"/")} 查询`;
+  const g=(l,k,o,cur)=>`<div class="tgrp"><span class="tl">${l}</span>${o.map(([v,n])=>`<button data-f="${k}" data-v="${v}" class="${String(cur)===String(v)?"on":""}">${n}</button>`).join("")}</div>`;
+  $("#tfil").innerHTML=g("天数","d",[[0,"都看"],[4,"4天"],[5,"5天"]],tDays)+g("机票","f",[[false,"都看"],[true,"只看配得上的"]],tFit)+g("排序","s",[["fit","推荐"],["price","价格低到高"]],tSort);
+  $("#tfil").querySelectorAll("button").forEach(b=>b.onclick=()=>{const v=b.dataset.v;if(b.dataset.f==="d")tDays=+v;else if(b.dataset.f==="f")tFit=v==="true";else tSort=v;renderTours()});
+  let L=TD.tours.filter(t=>(!tDays||t.days===tDays)&&(!tFit||best(t)));
+  L=tSort==="price"?[...L].sort((a,b)=>a.est-b.est):[...L].sort((a,b)=>best(b)-best(a));
+  $("#tlist").innerHTML=L.length?L.map(tourHtml).join(""):`<div class="card empty">没有符合的旅行团</div>`;
+  $("#tpend").innerHTML=TD.pending.map(p=>`<div class="chg"><div><b>${p[0]}</b> · ${p[1]}<div class="note">${p[2]} · <a class="u" href="${p[3]}" target="_blank" rel="noopener">打开网页 ↗</a></div></div></div>`).join("");
+}
+fetch("data/tours.json?"+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{TD=d;renderTours()});
 showPage();
 Promise.all([fetch("data/latest.json?"+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null),
              fetch("data/history.json?"+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([d,h])=>{
