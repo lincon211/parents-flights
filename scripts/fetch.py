@@ -25,12 +25,12 @@ DATA = ROOT / "data"
 ORIGINS = "YYZ,YTZ"              # 多伦多皮尔逊、多伦多市中心比利·毕晓普岛机场
 DESTS = ["YYC"]                  # 卡尔加里
 TRIPS = [
-    {"id": "D", "label": "6月22日上午去卡尔加里，6月26日下午回多伦多", "out": "2027-06-22", "ret": "2027-06-26"},
+    {"id": "E", "label": "6月21日上午去卡尔加里，6月25日晚上回多伦多", "out": "2027-06-21", "ret": "2027-06-25"},
 ]
 CURRENCY = "CAD"
 # 起飞时段（当地时间，单位：分钟）：去程上午，回程下午
 OUT_WINDOW = (6 * 60, 12 * 60)        # 去程 06:00–12:00 起飞
-RET_WINDOW = (12 * 60, 23 * 60 + 59)  # 回程 12:00–23:59 起飞（下午或晚上，午夜前）
+RET_WINDOW = (18 * 60, 23 * 60 + 59)  # 回程 18:00–23:59 起飞（晚上，午夜前）
 DIRECT_ONLY = True               # 国内段直飞为主，需要转机的放进“被排除”，可手动加回
 MAX_LAYOVER_MIN = 180            # 手动加回的转机航班，转机等待不超过3小时
 RETURN_PROBES_PER_TRIP = int(os.environ.get("RETURN_PROBES", "10"))  # 深入查回程的合格去程数量
@@ -162,7 +162,7 @@ def dep_slot(t):
         return "清晨"
     if h <= 12:
         return "上午"
-    if h < 19:
+    if h < 18:
         return "下午"
     if h < 24:
         return "晚上"
@@ -185,7 +185,7 @@ def reject_reason(leg, kind="out"):
     lo, hi = OUT_WINDOW if kind == "out" else RET_WINDOW
     m = minutes(leg["dep"])
     if m is not None and not (lo <= m <= hi):
-        want = "上午" if kind == "out" else "下午或晚上"
+        want = "上午" if kind == "out" else "晚上"
         return f"不是{want}起飞（{leg['dep'][11:16]}起飞）"
     return None
 

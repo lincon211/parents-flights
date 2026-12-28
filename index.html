@@ -120,7 +120,7 @@ svg text{fill:var(--muted);font-size:11px}
 <body>
 <div class="wrap">
   <h1>爸妈多伦多⇄卡尔加里机票追踪</h1>
-  <div class="sub">多伦多 ⇄ 卡尔加里 · 2027年6月22日上午去 · 6月26日下午或晚上回 · 经济舱 · 每人含1件托运＋1件随身 · 直飞优先 · <span id="upd">加载中…</span></div>
+  <div class="sub">多伦多 ⇄ 卡尔加里 · 2027年6月21日上午去 · 6月25日晚上回 · 经济舱 · 每人含1件托运＋1件随身 · 直飞优先 · <span id="upd">加载中…</span></div>
 
   <nav class="pnav" id="pnav">
     <a href="#fav" data-p="fav">收藏夹</a>
@@ -160,7 +160,7 @@ svg text{fill:var(--muted);font-size:11px}
   <div class="card note">
     <ul>
       <li>出发：多伦多皮尔逊机场（YYZ）或多伦多市中心岛机场（YTZ）；到达：卡尔加里（YYC）。回程相反。</li>
-      <li>日期和时段：2027年6月22日<b>上午</b>（6:00–12:00）起飞去卡尔加里，6月26日<b>下午或晚上</b>（12:00 到午夜12点前）起飞回多伦多，均为当地时间。注意：卡尔加里比多伦多晚2小时，晚上9点以后起飞的航班到多伦多已经是第二天凌晨（卡片上落地时间旁边有“+1”）。不在时段内的航班放在“便宜但被排除的选项”里，可以手动加回。</li>
+      <li>日期和时段：2027年6月21日<b>上午</b>（6:00–12:00）起飞去卡尔加里，6月25日<b>晚上</b>（18:00 到午夜12点前）起飞回多伦多，均为当地时间。注意：卡尔加里比多伦多晚2小时，晚上9点以后起飞的航班到多伦多已经是第二天凌晨（卡片上落地时间旁边有“+1”）。不在时段内的航班放在“便宜但被排除的选项”里，可以手动加回。</li>
       <li>只看经济舱，<b>只保留直飞</b>。需要转机的航班也放进被排除的选项里，可手动加回（转机等待不超过3小时）。多伦多飞卡尔加里直飞约4–4.5小时，回程约3.5–4小时（卡尔加里比多伦多晚2小时，看落地钟点时要注意时差）。</li>
       <li><b>行李：每人都按至少1件托运＋1件随身行李计算</b>。加拿大国内最便宜的经济舱票一般不含免费托运（有的连登机箱都不含）。网站查询时已让谷歌航班按“带1件随身行李”报价（会自动避开不能带登机箱的最低票价，或把登机箱费算进去）；谷歌标明不含免费托运的，再按航司网上预付第1件托运的价格加进总价（每程：加航约$45、西捷约$50、波特约$50、Flair约$55）。所以卡片上的价格是<b>含行李的估算总价</b>，下面会写明“票价＋托运费”。订票时记得在网上<b>预先加购托运行李</b>（比在机场付便宜），或者直接买含行李的高一档票价（加航 Flex、西捷 EconoFlex、波特 Flexible 都含1件托运，如果价差小于行李费更划算）。</li>
       <li><b>时间榜</b>：往返总飞行时间（小时）。不在规定时段的（手动加回的）每程加罚2小时。</li>
@@ -177,9 +177,9 @@ svg text{fill:var(--muted);font-size:11px}
 </div>
 <script>
 const $=s=>document.querySelector(s);
-const TRIPNAME={D:"6/22去·6/26回"};
-const ACTIVE=["D"];   // 只看多伦多⇄卡尔加里 6/22–6/26（之前中国⇄加拿大的记录不再显示）
-let D=null,H=[],tab="D",dest="all";
+const TRIPNAME={E:"6/21去·6/25回"};
+const ACTIVE=["E"];   // 只看多伦多⇄卡尔加里 6/21–6/25（之前 6/22–6/26 和中国⇄加拿大的记录不再显示）
+let D=null,H=[],tab="E",dest="all";
 try{const v=localStorage.getItem("orig");if(["all","YYZ","YTZ"].includes(v))dest=v}catch(e){}
 const DESTNAME={all:"两个机场都看",YYZ:"只看皮尔逊（YYZ）",YTZ:"只看市中心岛机场（YTZ）"};
 function fmtDur(m){return Math.floor(m/60)+"小时"+(m%60?String(m%60).padStart(2,"0")+"分":"")}
@@ -438,7 +438,7 @@ function pairHtml(p,i,extra,withDec){
   const os_=p.out_slot||p.arr_slot, rs_=p.ret_slot||"";
   const sc=(v,want)=>v===want?"g":"w";
   const os = p._os != null ? p._os : p.overall_score;
-  const tags = `<span class="tg ${sc(os_,"上午")}">去程${os_}起飞</span>` + (rs_?`<span class="tg ${rs_==="下午"||rs_==="晚上"?"g":"w"}">回程${rs_}起飞</span>`:"") +
+  const tags = `<span class="tg ${sc(os_,"上午")}">去程${os_}起飞</span>` + (rs_?`<span class="tg ${rs_==="晚上"?"g":"w"}">回程${rs_}起飞</span>`:"") +
     (p.out.layovers.length||p.ret.layovers.length?'<span class="tg w">需转机</span>':'<span class="tg g">直飞</span>') +
     (bagAdd(p)?`<span class="tg w" title="票价不含免费托运，已把预付1件托运的费用算进总价">托运费已加入</span>`:'<span class="tg g">含1托运＋1随身</span>') +
     (isNew(p.key)?'<span class="tg new">新增</span>':"") +
@@ -533,7 +533,7 @@ function renderTrend(){
   const all=ACTIVE.flatMap(k=>pts[k]).map(p=>p[1]);if(!all.length){$("#trend").innerHTML=`<div class="empty">暂无价格记录</div>`;return}
   const mn=Math.min(...all)*0.97,mx=Math.max(...all)*1.03,n=Math.max(H.length-1,1);
   const X=i=>pad+(W-pad*2)*i/n,Y=v=>Hh-25-(Hh-45)*(v-mn)/((mx-mn)||1);
-  const col={D:"var(--accent)"};
+  const col={E:"var(--accent)"};
   let svg=`<svg viewBox="0 0 ${W} ${Hh}" width="100%" role="img" aria-label="最低价走势">`;
   for(const k of ACTIVE){const p=pts[k];if(!p.length)continue;
     svg+=`<polyline fill="none" stroke="${col[k]}" stroke-width="2" points="${p.map(([i,v])=>X(i)+","+Y(v)).join(" ")}"/>`;
